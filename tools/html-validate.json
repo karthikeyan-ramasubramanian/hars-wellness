@@ -1,0 +1,10 @@
+{
+  "extends": ["html-validate:recommended"],
+  "rules": {
+    "no-trailing-whitespace": "off",
+    "void-style": "off",
+    "long-title": "off",
+    "attribute-boolean-style": "off",
+    "tel-non-breaking": ["error", { "ignoreClasses": ["btn", "method"] }]
+  }
+}

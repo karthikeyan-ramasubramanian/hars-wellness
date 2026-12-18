@@ -1,0 +1,17 @@
+// Cloudflare Pages configuration (source of truth once deployed from Git).
+// Build command: npm run build:release   ·   Output directory: dist   ·   Root directory: (repository root)
+// Secrets are NOT stored here — set them in Pages → Settings → Variables and secrets (see .dev.vars.example).
+{
+  "$schema": "./tools/node_modules/wrangler/config-schema.json",
+  "name": "hars-wellness",
+  "pages_build_output_dir": "./dist",
+  "compatibility_date": "2026-12-01"
+
+  // Recommended bindings (create the resources first, then uncomment with their real IDs):
+  // "kv_namespaces": [
+  //   { "binding": "ENQUIRY_KV", "id": "<kv-namespace-id>" }
+  // ],
+  // "analytics_engine_datasets": [
+  //   { "binding": "EVENTS", "dataset": "hars_wellness_events" }
+  // ]
+}

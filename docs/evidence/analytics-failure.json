@@ -1,0 +1,42 @@
+{
+ "base": "local-production-simulation",
+ "ranAt": "2026-12-18T16:28:39.071Z",
+ "results": [
+  {
+   "title": "every analytics request fails (Google and /api/event unreachable)",
+   "pass": true,
+   "detail": "reference HW-ZZP267; signed deliveries at the test inbox for it: 1; mobile menu opens: true; uncaught page errors: 0",
+   "menuOpens": true,
+   "aborted": {
+    "google": 1,
+    "firstParty": 2,
+    "script": 0
+   },
+   "pageErrors": []
+  },
+  {
+   "title": "site.js (navigation + analytics) fails to load",
+   "pass": true,
+   "detail": "reference HW-Q4DW8Y; signed deliveries at the test inbox for it: 1; uncaught page errors: 0",
+   "menuOpens": null,
+   "aborted": {
+    "google": 0,
+    "firstParty": 0,
+    "script": 1
+   },
+   "pageErrors": []
+  },
+  {
+   "title": "analytics functions throw on every call",
+   "pass": true,
+   "detail": "reference HW-PAYXH2; signed deliveries at the test inbox for it: 1; mobile menu opens: true; uncaught page errors: 0",
+   "menuOpens": true,
+   "aborted": {
+    "google": 0,
+    "firstParty": 0,
+    "script": 0
+   },
+   "pageErrors": []
+  }
+ ]
+}

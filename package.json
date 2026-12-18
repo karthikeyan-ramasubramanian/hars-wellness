@@ -1,0 +1,17 @@
+{
+  "name": "hars-wellness-site",
+  "private": true,
+  "description": "Har’s Wellness website — static build for Cloudflare Pages with Pages Functions for enquiries.",
+  "type": "module",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "build": "node scripts/build.mjs --mode=production",
+    "build:release": "node scripts/build.mjs --mode=production --exclude-pending",
+    "build:preview": "node scripts/build.mjs --mode=preview",
+    "dev": "npm run build:preview && tools/node_modules/.bin/wrangler pages dev --port 8788 --ip 127.0.0.1",
+    "sink": "node tools/scripts/webhook-sink.mjs",
+    "test": "node --test \"tests/*.test.mjs\""
+  }
+}

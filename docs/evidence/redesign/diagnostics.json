@@ -1,0 +1,708 @@
+{
+ "base": "local-production-simulation",
+ "capturedAt": "2026-12-18T16:29:51.760Z",
+ "report": [
+  {
+   "url": "local-production-simulation/",
+   "width": 360,
+   "status": 200,
+   "file": "home-360.png",
+   "horizontalOverflow": false,
+   "docWidth": 360,
+   "viewport": 360,
+   "height": 11606,
+   "title": "Naturopathy & Aesthetic Clinic in Pallikaranai, Chennai - Har’s Wellness",
+   "h1": [
+    "Naturopathy & aesthetic clinic in Pallikaranai, Chennai - Natural care. Healthy skin. Holistic wellness."
+   ],
+   "transferKB": 103,
+   "requests": 10,
+   "thirdPartyHosts": [
+    "www.googletagmanager.com"
+   ],
+   "consoleErrors": [
+    "error: Failed to load resource: net::ERR_FAILED"
+   ],
+   "failed": [
+    "net::ERR_FAILED https://www.googletagmanager.com/gtag/js?id=G-DVFVZY7VY1"
+   ]
+  },
+  {
+   "url": "local-production-simulation/",
+   "width": 390,
+   "status": 304,
+   "file": "home-390.png",
+   "horizontalOverflow": false,
+   "docWidth": 390,
+   "viewport": 390,
+   "height": 11264,
+   "title": "Naturopathy & Aesthetic Clinic in Pallikaranai, Chennai - Har’s Wellness",
+   "h1": [
+    "Naturopathy & aesthetic clinic in Pallikaranai, Chennai - Natural care. Healthy skin. Holistic wellness."
+   ],
+   "transferKB": 2,
+   "requests": 9,
+   "thirdPartyHosts": [
+    "www.googletagmanager.com"
+   ],
+   "consoleErrors": [
+    "error: Failed to load resource: net::ERR_FAILED"
+   ],
+   "failed": [
+    "net::ERR_FAILED https://www.googletagmanager.com/gtag/js?id=G-DVFVZY7VY1"
+   ]
+  },
+  {
+   "url": "local-production-simulation/",
+   "width": 430,
+   "status": 304,
+   "file": "home-430.png",
+   "horizontalOverflow": false,
+   "docWidth": 430,
+   "viewport": 430,
+   "height": 11204,
+   "title": "Naturopathy & Aesthetic Clinic in Pallikaranai, Chennai - Har’s Wellness",
+   "h1": [
+    "Naturopathy & aesthetic clinic in Pallikaranai, Chennai - Natural care. Healthy skin. Holistic wellness."
+   ],
+   "transferKB": 16,
+   "requests": 9,
+   "thirdPartyHosts": [
+    "www.googletagmanager.com"
+   ],
+   "consoleErrors": [
+    "error: Failed to load resource: net::ERR_FAILED"
+   ],
+   "failed": [
+    "net::ERR_FAILED https://www.googletagmanager.com/gtag/js?id=G-DVFVZY7VY1"
+   ]
+  },
+  {
+   "url": "local-production-simulation/",
+   "width": 768,
+   "status": 304,
+   "file": "home-768.png",
+   "horizontalOverflow": false,
+   "docWidth": 768,
+   "viewport": 768,
+   "height": 9632,
+   "title": "Naturopathy & Aesthetic Clinic in Pallikaranai, Chennai - Har’s Wellness",
+   "h1": [
+    "Naturopathy & aesthetic clinic in Pallikaranai, Chennai - Natural care. Healthy skin. Holistic wellness."
+   ],
+   "transferKB": 21,
+   "requests": 9,
+   "thirdPartyHosts": [
+    "www.googletagmanager.com"
+   ],
+   "consoleErrors": [
+    "error: Failed to load resource: net::ERR_FAILED"
+   ],
+   "failed": [
+    "net::ERR_FAILED https://www.googletagmanager.com/gtag/js?id=G-DVFVZY7VY1"
+   ]
+  },
+  {
+   "url": "local-production-simulation/",
+   "width": 1024,
+   "status": 304,
+   "file": "home-1024.png",
+   "horizontalOverflow": false,
+   "docWidth": 1024,
+   "viewport": 1024,
+   "height": 7637,
+   "title": "Naturopathy & Aesthetic Clinic in Pallikaranai, Chennai - Har’s Wellness",
+   "h1": [
+    "Naturopathy & aesthetic clinic in Pallikaranai, Chennai - Natural care. Healthy skin. Holistic wellness."
+   ],
+   "transferKB": 2,
+   "requests": 9,
+   "thirdPartyHosts": [
+    "www.googletagmanager.com"
+   ],
+   "consoleErrors": [
+    "error: Failed to load resource: net::ERR_FAILED"
+   ],
+   "failed": [
+    "net::ERR_FAILED https://www.googletagmanager.com/gtag/js?id=G-DVFVZY7VY1"
+   ]
+  },
+  {
+   "url": "local-production-simulation/",
+   "width": 1440,
+   "status": 304,
+   "file": "home-1440.png",
+   "horizontalOverflow": false,
+   "docWidth": 1440,
+   "viewport": 1440,
+   "height": 7166,
+   "title": "Naturopathy & Aesthetic Clinic in Pallikaranai, Chennai - Har’s Wellness",
+   "h1": [
+    "Naturopathy & aesthetic clinic in Pallikaranai, Chennai - Natural care. Healthy skin. Holistic wellness."
+   ],
+   "transferKB": 2,
+   "requests": 9,
+   "thirdPartyHosts": [
+    "www.googletagmanager.com"
+   ],
+   "consoleErrors": [
+    "error: Failed to load resource: net::ERR_FAILED"
+   ],
+   "failed": [
+    "net::ERR_FAILED https://www.googletagmanager.com/gtag/js?id=G-DVFVZY7VY1"
+   ]
+  },
+  {
+   "url": "local-production-simulation/",
+   "width": 1920,
+   "status": 304,
+   "file": "home-1920.png",
+   "horizontalOverflow": false,
+   "docWidth": 1920,
+   "viewport": 1920,
+   "height": 7210,
+   "title": "Naturopathy & Aesthetic Clinic in Pallikaranai, Chennai - Har’s Wellness",
+   "h1": [
+    "Naturopathy & aesthetic clinic in Pallikaranai, Chennai - Natural care. Healthy skin. Holistic wellness."
+   ],
+   "transferKB": 2,
+   "requests": 9,
+   "thirdPartyHosts": [
+    "www.googletagmanager.com"
+   ],
+   "consoleErrors": [
+    "error: Failed to load resource: net::ERR_FAILED"
+   ],
+   "failed": [
+    "net::ERR_FAILED https://www.googletagmanager.com/gtag/js?id=G-DVFVZY7VY1"
+   ]
+  },
+  {
+   "url": "local-production-simulation/contact",
+   "width": 360,
+   "status": 200,
+   "file": "contact-360.png",
+   "horizontalOverflow": false,
+   "docWidth": 360,
+   "viewport": 360,
+   "height": 6747,
+   "title": "Contact & Book an Appointment - Har’s Wellness, Pallikaranai",
+   "h1": [
+    "Contact and appointments"
+   ],
+   "transferKB": 16,
+   "requests": 9,
+   "thirdPartyHosts": [
+    "www.googletagmanager.com"
+   ],
+   "consoleErrors": [
+    "error: Failed to load resource: net::ERR_FAILED"
+   ],
+   "failed": [
+    "net::ERR_FAILED https://www.googletagmanager.com/gtag/js?id=G-DVFVZY7VY1"
+   ]
+  },
+  {
+   "url": "local-production-simulation/contact",
+   "width": 390,
+   "status": 304,
+   "file": "contact-390.png",
+   "horizontalOverflow": false,
+   "docWidth": 390,
+   "viewport": 390,
+   "height": 6573,
+   "title": "Contact & Book an Appointment - Har’s Wellness, Pallikaranai",
+   "h1": [
+    "Contact and appointments"
+   ],
+   "transferKB": 2,
+   "requests": 9,
+   "thirdPartyHosts": [
+    "www.googletagmanager.com"
+   ],
+   "consoleErrors": [
+    "error: Failed to load resource: net::ERR_FAILED"
+   ],
+   "failed": [
+    "net::ERR_FAILED https://www.googletagmanager.com/gtag/js?id=G-DVFVZY7VY1"
+   ]
+  },
+  {
+   "url": "local-production-simulation/contact",
+   "width": 430,
+   "status": 304,
+   "file": "contact-430.png",
+   "horizontalOverflow": false,
+   "docWidth": 430,
+   "viewport": 430,
+   "height": 6406,
+   "title": "Contact & Book an Appointment - Har’s Wellness, Pallikaranai",
+   "h1": [
+    "Contact and appointments"
+   ],
+   "transferKB": 2,
+   "requests": 9,
+   "thirdPartyHosts": [
+    "www.googletagmanager.com"
+   ],
+   "consoleErrors": [
+    "error: Failed to load resource: net::ERR_FAILED"
+   ],
+   "failed": [
+    "net::ERR_FAILED https://www.googletagmanager.com/gtag/js?id=G-DVFVZY7VY1"
+   ]
+  },
+  {
+   "url": "local-production-simulation/contact",
+   "width": 768,
+   "status": 304,
+   "file": "contact-768.png",
+   "horizontalOverflow": false,
+   "docWidth": 768,
+   "viewport": 768,
+   "height": 5439,
+   "title": "Contact & Book an Appointment - Har’s Wellness, Pallikaranai",
+   "h1": [
+    "Contact and appointments"
+   ],
+   "transferKB": 2,
+   "requests": 9,
+   "thirdPartyHosts": [
+    "www.googletagmanager.com"
+   ],
+   "consoleErrors": [
+    "error: Failed to load resource: net::ERR_FAILED"
+   ],
+   "failed": [
+    "net::ERR_FAILED https://www.googletagmanager.com/gtag/js?id=G-DVFVZY7VY1"
+   ]
+  },
+  {
+   "url": "local-production-simulation/contact",
+   "width": 1024,
+   "status": 304,
+   "file": "contact-1024.png",
+   "horizontalOverflow": false,
+   "docWidth": 1024,
+   "viewport": 1024,
+   "height": 4334,
+   "title": "Contact & Book an Appointment - Har’s Wellness, Pallikaranai",
+   "h1": [
+    "Contact and appointments"
+   ],
+   "transferKB": 2,
+   "requests": 9,
+   "thirdPartyHosts": [
+    "www.googletagmanager.com"
+   ],
+   "consoleErrors": [
+    "error: Failed to load resource: net::ERR_FAILED"
+   ],
+   "failed": [
+    "net::ERR_FAILED https://www.googletagmanager.com/gtag/js?id=G-DVFVZY7VY1"
+   ]
+  },
+  {
+   "url": "local-production-simulation/contact",
+   "width": 1440,
+   "status": 304,
+   "file": "contact-1440.png",
+   "horizontalOverflow": false,
+   "docWidth": 1440,
+   "viewport": 1440,
+   "height": 4142,
+   "title": "Contact & Book an Appointment - Har’s Wellness, Pallikaranai",
+   "h1": [
+    "Contact and appointments"
+   ],
+   "transferKB": 2,
+   "requests": 9,
+   "thirdPartyHosts": [
+    "www.googletagmanager.com"
+   ],
+   "consoleErrors": [
+    "error: Failed to load resource: net::ERR_FAILED"
+   ],
+   "failed": [
+    "net::ERR_FAILED https://www.googletagmanager.com/gtag/js?id=G-DVFVZY7VY1"
+   ]
+  },
+  {
+   "url": "local-production-simulation/contact",
+   "width": 1920,
+   "status": 304,
+   "file": "contact-1920.png",
+   "horizontalOverflow": false,
+   "docWidth": 1920,
+   "viewport": 1920,
+   "height": 4158,
+   "title": "Contact & Book an Appointment - Har’s Wellness, Pallikaranai",
+   "h1": [
+    "Contact and appointments"
+   ],
+   "transferKB": 2,
+   "requests": 9,
+   "thirdPartyHosts": [
+    "www.googletagmanager.com"
+   ],
+   "consoleErrors": [
+    "error: Failed to load resource: net::ERR_FAILED"
+   ],
+   "failed": [
+    "net::ERR_FAILED https://www.googletagmanager.com/gtag/js?id=G-DVFVZY7VY1"
+   ]
+  },
+  {
+   "url": "local-production-simulation/naturopathy",
+   "width": 390,
+   "status": 200,
+   "file": "naturopathy-390.png",
+   "horizontalOverflow": false,
+   "docWidth": 390,
+   "viewport": 390,
+   "height": 14810,
+   "title": "Naturopathy Clinic in Pallikaranai, Chennai - Har’s Wellness",
+   "h1": [
+    "Naturopathy clinic in Pallikaranai, Chennai"
+   ],
+   "transferKB": 12,
+   "requests": 7,
+   "thirdPartyHosts": [
+    "www.googletagmanager.com"
+   ],
+   "consoleErrors": [
+    "error: Failed to load resource: net::ERR_FAILED"
+   ],
+   "failed": [
+    "net::ERR_FAILED https://www.googletagmanager.com/gtag/js?id=G-DVFVZY7VY1"
+   ]
+  },
+  {
+   "url": "local-production-simulation/naturopathy",
+   "width": 1440,
+   "status": 304,
+   "file": "naturopathy-1440.png",
+   "horizontalOverflow": false,
+   "docWidth": 1440,
+   "viewport": 1440,
+   "height": 8970,
+   "title": "Naturopathy Clinic in Pallikaranai, Chennai - Har’s Wellness",
+   "h1": [
+    "Naturopathy clinic in Pallikaranai, Chennai"
+   ],
+   "transferKB": 2,
+   "requests": 7,
+   "thirdPartyHosts": [
+    "www.googletagmanager.com"
+   ],
+   "consoleErrors": [
+    "error: Failed to load resource: net::ERR_FAILED"
+   ],
+   "failed": [
+    "net::ERR_FAILED https://www.googletagmanager.com/gtag/js?id=G-DVFVZY7VY1"
+   ]
+  },
+  {
+   "url": "local-production-simulation/pcos-lifestyle-support",
+   "width": 390,
+   "status": 200,
+   "file": "pcos-lifestyle-support-390.png",
+   "horizontalOverflow": false,
+   "docWidth": 390,
+   "viewport": 390,
+   "height": 11243,
+   "title": "PCOS Lifestyle Support in Pallikaranai, Chennai - Har’s Wellness",
+   "h1": [
+    "PCOS lifestyle support in Pallikaranai, Chennai"
+   ],
+   "transferKB": 11,
+   "requests": 7,
+   "thirdPartyHosts": [
+    "www.googletagmanager.com"
+   ],
+   "consoleErrors": [
+    "error: Failed to load resource: net::ERR_FAILED"
+   ],
+   "failed": [
+    "net::ERR_FAILED https://www.googletagmanager.com/gtag/js?id=G-DVFVZY7VY1"
+   ]
+  },
+  {
+   "url": "local-production-simulation/pcos-lifestyle-support",
+   "width": 1440,
+   "status": 304,
+   "file": "pcos-lifestyle-support-1440.png",
+   "horizontalOverflow": false,
+   "docWidth": 1440,
+   "viewport": 1440,
+   "height": 7791,
+   "title": "PCOS Lifestyle Support in Pallikaranai, Chennai - Har’s Wellness",
+   "h1": [
+    "PCOS lifestyle support in Pallikaranai, Chennai"
+   ],
+   "transferKB": 2,
+   "requests": 7,
+   "thirdPartyHosts": [
+    "www.googletagmanager.com"
+   ],
+   "consoleErrors": [
+    "error: Failed to load resource: net::ERR_FAILED"
+   ],
+   "failed": [
+    "net::ERR_FAILED https://www.googletagmanager.com/gtag/js?id=G-DVFVZY7VY1"
+   ]
+  },
+  {
+   "url": "local-production-simulation/manual-facial-lifting",
+   "width": 390,
+   "status": 200,
+   "file": "manual-facial-lifting-390.png",
+   "horizontalOverflow": false,
+   "docWidth": 390,
+   "viewport": 390,
+   "height": 12524,
+   "title": "Manual Facial Lifting & Face Sculpting in Pallikaranai - Har’s Wellness",
+   "h1": [
+    "Manual facial lifting and face sculpting massage in Pallikaranai"
+   ],
+   "transferKB": 12,
+   "requests": 7,
+   "thirdPartyHosts": [
+    "www.googletagmanager.com"
+   ],
+   "consoleErrors": [
+    "error: Failed to load resource: net::ERR_FAILED"
+   ],
+   "failed": [
+    "net::ERR_FAILED https://www.googletagmanager.com/gtag/js?id=G-DVFVZY7VY1"
+   ]
+  },
+  {
+   "url": "local-production-simulation/manual-facial-lifting",
+   "width": 1440,
+   "status": 304,
+   "file": "manual-facial-lifting-1440.png",
+   "horizontalOverflow": false,
+   "docWidth": 1440,
+   "viewport": 1440,
+   "height": 8771,
+   "title": "Manual Facial Lifting & Face Sculpting in Pallikaranai - Har’s Wellness",
+   "h1": [
+    "Manual facial lifting and face sculpting massage in Pallikaranai"
+   ],
+   "transferKB": 2,
+   "requests": 7,
+   "thirdPartyHosts": [
+    "www.googletagmanager.com"
+   ],
+   "consoleErrors": [
+    "error: Failed to load resource: net::ERR_FAILED"
+   ],
+   "failed": [
+    "net::ERR_FAILED https://www.googletagmanager.com/gtag/js?id=G-DVFVZY7VY1"
+   ]
+  },
+  {
+   "url": "local-production-simulation/faq",
+   "width": 390,
+   "status": 200,
+   "file": "faq-390.png",
+   "horizontalOverflow": false,
+   "docWidth": 390,
+   "viewport": 390,
+   "height": 6543,
+   "title": "Frequently Asked Questions - Har’s Wellness, Pallikaranai",
+   "h1": [
+    "Frequently asked questions"
+   ],
+   "transferKB": 16,
+   "requests": 7,
+   "thirdPartyHosts": [
+    "www.googletagmanager.com"
+   ],
+   "consoleErrors": [
+    "error: Failed to load resource: net::ERR_FAILED"
+   ],
+   "failed": [
+    "net::ERR_FAILED https://www.googletagmanager.com/gtag/js?id=G-DVFVZY7VY1"
+   ]
+  },
+  {
+   "url": "local-production-simulation/faq",
+   "width": 1440,
+   "status": 304,
+   "file": "faq-1440.png",
+   "horizontalOverflow": false,
+   "docWidth": 1440,
+   "viewport": 1440,
+   "height": 5316,
+   "title": "Frequently Asked Questions - Har’s Wellness, Pallikaranai",
+   "h1": [
+    "Frequently asked questions"
+   ],
+   "transferKB": 2,
+   "requests": 7,
+   "thirdPartyHosts": [
+    "www.googletagmanager.com"
+   ],
+   "consoleErrors": [
+    "error: Failed to load resource: net::ERR_FAILED"
+   ],
+   "failed": [
+    "net::ERR_FAILED https://www.googletagmanager.com/gtag/js?id=G-DVFVZY7VY1"
+   ]
+  },
+  {
+   "url": "local-production-simulation/knowledge-centre/pcos-guide",
+   "width": 390,
+   "status": 200,
+   "file": "knowledge-centre_pcos-guide-390.png",
+   "horizontalOverflow": false,
+   "docWidth": 390,
+   "viewport": 390,
+   "height": 11606,
+   "title": "PCOS Guide: Symptoms, Diagnosis, Lifestyle & Pregnancy - Har’s Wellness",
+   "h1": [
+    "PCOS: symptoms, causes, lifestyle and when to see a doctor"
+   ],
+   "transferKB": 12,
+   "requests": 7,
+   "thirdPartyHosts": [
+    "www.googletagmanager.com"
+   ],
+   "consoleErrors": [
+    "error: Failed to load resource: net::ERR_FAILED"
+   ],
+   "failed": [
+    "net::ERR_FAILED https://www.googletagmanager.com/gtag/js?id=G-DVFVZY7VY1"
+   ]
+  },
+  {
+   "url": "local-production-simulation/knowledge-centre/pcos-guide",
+   "width": 1440,
+   "status": 304,
+   "file": "knowledge-centre_pcos-guide-1440.png",
+   "horizontalOverflow": false,
+   "docWidth": 1440,
+   "viewport": 1440,
+   "height": 8897,
+   "title": "PCOS Guide: Symptoms, Diagnosis, Lifestyle & Pregnancy - Har’s Wellness",
+   "h1": [
+    "PCOS: symptoms, causes, lifestyle and when to see a doctor"
+   ],
+   "transferKB": 2,
+   "requests": 7,
+   "thirdPartyHosts": [
+    "www.googletagmanager.com"
+   ],
+   "consoleErrors": [
+    "error: Failed to load resource: net::ERR_FAILED"
+   ],
+   "failed": [
+    "net::ERR_FAILED https://www.googletagmanager.com/gtag/js?id=G-DVFVZY7VY1"
+   ]
+  },
+  {
+   "url": "local-production-simulation/dr-thamaraiselvi",
+   "width": 390,
+   "status": 200,
+   "file": "dr-thamaraiselvi-390.png",
+   "horizontalOverflow": false,
+   "docWidth": 390,
+   "viewport": 390,
+   "height": 6684,
+   "title": "Dr. Thamaraiselvi P, BNYS - Naturopathy Doctor | Har’s Wellness",
+   "h1": [
+    "Dr. Thamaraiselvi P"
+   ],
+   "transferKB": 8,
+   "requests": 8,
+   "thirdPartyHosts": [
+    "www.googletagmanager.com"
+   ],
+   "consoleErrors": [
+    "error: Failed to load resource: net::ERR_FAILED"
+   ],
+   "failed": [
+    "net::ERR_FAILED https://www.googletagmanager.com/gtag/js?id=G-DVFVZY7VY1"
+   ]
+  },
+  {
+   "url": "local-production-simulation/dr-thamaraiselvi",
+   "width": 1440,
+   "status": 304,
+   "file": "dr-thamaraiselvi-1440.png",
+   "horizontalOverflow": false,
+   "docWidth": 1440,
+   "viewport": 1440,
+   "height": 4873,
+   "title": "Dr. Thamaraiselvi P, BNYS - Naturopathy Doctor | Har’s Wellness",
+   "h1": [
+    "Dr. Thamaraiselvi P"
+   ],
+   "transferKB": 2,
+   "requests": 8,
+   "thirdPartyHosts": [
+    "www.googletagmanager.com"
+   ],
+   "consoleErrors": [
+    "error: Failed to load resource: net::ERR_FAILED"
+   ],
+   "failed": [
+    "net::ERR_FAILED https://www.googletagmanager.com/gtag/js?id=G-DVFVZY7VY1"
+   ]
+  },
+  {
+   "url": "local-production-simulation/nope",
+   "width": 390,
+   "status": 404,
+   "file": "nope-390.png",
+   "horizontalOverflow": false,
+   "docWidth": 390,
+   "viewport": 390,
+   "height": 2638,
+   "title": "Page not found - Har’s Wellness",
+   "h1": [
+    "Sorry, we can’t find that page"
+   ],
+   "transferKB": 6,
+   "requests": 7,
+   "thirdPartyHosts": [
+    "www.googletagmanager.com"
+   ],
+   "consoleErrors": [
+    "error: Failed to load resource: the server responded with a status of 404 (Not Found)",
+    "error: Failed to load resource: net::ERR_FAILED"
+   ],
+   "failed": [
+    "net::ERR_FAILED https://www.googletagmanager.com/gtag/js?id=G-DVFVZY7VY1"
+   ]
+  },
+  {
+   "url": "local-production-simulation/nope",
+   "width": 1440,
+   "status": 404,
+   "file": "nope-1440.png",
+   "horizontalOverflow": false,
+   "docWidth": 1440,
+   "viewport": 1440,
+   "height": 1769,
+   "title": "Page not found - Har’s Wellness",
+   "h1": [
+    "Sorry, we can’t find that page"
+   ],
+   "transferKB": 6,
+   "requests": 7,
+   "thirdPartyHosts": [
+    "www.googletagmanager.com"
+   ],
+   "consoleErrors": [
+    "error: Failed to load resource: the server responded with a status of 404 (Not Found)",
+    "error: Failed to load resource: net::ERR_FAILED"
+   ],
+   "failed": [
+    "net::ERR_FAILED https://www.googletagmanager.com/gtag/js?id=G-DVFVZY7VY1"
+   ]
+  }
+ ]
+}
