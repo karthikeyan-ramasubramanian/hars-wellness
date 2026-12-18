@@ -1,6 +1,6 @@
 # Final report: Har's Wellness website redesign
 
-18 December 2026 · branch `redesign/premium-2026` (local; **nothing committed, pushed or deployed**)
+18 December 2026 · branch `redesign/premium-2026` (committed and pushed to GitHub at the owner's request; **not merged into `main`, so the live site is unchanged**)
 
 **Status labels** used throughout, as the brief requires:
 

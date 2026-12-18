@@ -1,8 +1,8 @@
 # Deployment checklist
 
-**Nothing in this checklist has been done.** Claude has not committed, pushed, deployed, changed DNS or edited any listing. Each step below is for the owner, or for Claude **only with the owner's explicit approval at that time**.
+**Nothing in this checklist has been done, except pushing the branch.** At the owner's request, Claude committed the redesign and pushed the `redesign/premium-2026` branch to GitHub on 18 Dec 2026. Claude has not opened a pull request, merged into `main`, deployed, changed DNS or edited any listing. Each step below is for the owner, or for Claude **only with the owner's explicit approval at that time**.
 
-**How the live site deploys:** Cloudflare Pages project `hars-wellness` builds from GitHub `main`, so **pushing to `main` publishes to https://harswellness.in.** The redesign is on the local branch `redesign/premium-2026`.
+**How the live site deploys:** Cloudflare Pages project `hars-wellness` builds from GitHub `main`, so **pushing to `main` publishes to https://harswellness.in.** The redesign is on the branch `redesign/premium-2026`, pushed to GitHub on 18 Dec 2026 and not merged.
 
 ## 0. Safety nets already built in
 
@@ -84,7 +84,7 @@ Values never go in the repository. `.dev.vars.example` lists the same keys witho
 ## 4. Release (owner approves each step)
 
 1. [ ] Locally: `npm test`, then `npm run build:release`. Read which pages it says are held back.
-2. [ ] Push the branch and open a pull request. Cloudflare builds a **preview** deployment (noindex, no GA). Check it on the phone: Home, a service page, Contact.
+2. [ ] Push the branch (done on 18 Dec 2026) and open a pull request (not done yet). Cloudflare builds a **preview** deployment (noindex, no GA) once the build command and output directory from §2 are saved. Until then, expect branch builds to fail without publishing anything, because the repository has no `dist/`. Check the preview on the phone: Home, a service page, Contact.
 3. [ ] Set the Production variables, bindings and build settings (§2) **before** merging.
 4. [ ] Merge to `main`. This publishes the site.
 5. [ ] Go through §5 straight away.

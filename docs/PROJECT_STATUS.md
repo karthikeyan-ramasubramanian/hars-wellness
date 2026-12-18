@@ -2,14 +2,14 @@
 
 **Read this first after any interruption or context compaction.**
 
-- Repo: `/home/venkateshsubbaiah/AI/TS-Projects/hars-wellness`, branch `redesign/premium-2026` (local only, not pushed, nothing committed by Claude).
+- Repo: this repository, branch `redesign/premium-2026`. Committed and pushed to GitHub at the owner's request on 18 Dec 2026, with the GitHub no-reply address as the commit e-mail (set in this clone's `.git/config`). Not merged into `main`.
 - Spec: `HARS_WELLNESS_MASTER_PROMPT.md` (untracked owner file, now in `.gitignore` so it can never be committed or deployed) + the owner's pasted brief.
 - Live site: Cloudflare Pages project `hars-wellness`, deploys from GitHub `main`. **Never push `main`; never deploy; never change DNS/listings.**
 
 ## Current phase
 
 **Built and verified locally. Waiting for the owner: sign-off, business facts, delivery secrets, and explicit approval
-to commit, push or deploy.** (18 Dec 2026, end of day)
+to open a pull request or deploy. The branch is committed and pushed to GitHub.** (18 Dec 2026, end of day)
 
 - All 22 pages are built: Home, Contact, About, doctor profile, Services hub, Naturopathy, Aesthetic, Manual facial lifting,
   PCOS lifestyle support, Yoga, Testimonials (consent-gated), FAQ, Knowledge Centre + 5 articles, Privacy, 404, and two
@@ -107,6 +107,7 @@ to commit, push or deploy.** (18 Dec 2026, end of day)
 | 2026-12-18 | Removed: the footer disclaimer, the "not a diagnosis" box (Naturopathy, PCOS, 5 guides), the Naturopathy "Working safely alongside your doctor" section, the Contact "Not for emergencies" box, and the 4 reviewer notes on the doctor profile and Naturopathy | Owner's instruction. The open questions stay in `CLINICAL_REVIEW.md` §2. `medicalNote()`, `.notice--medical` and `.footer-disclaimer` deleted as unused. The other 10 reviewer notes (About, Aesthetic, Manual facial lifting, Yoga, Testimonials, Privacy) are unchanged |
 | 2026-12-18 | No em dashes anywhere on the site: all 157 replaced (commas, colons, full stops, brackets; a hyphen only in two code comments). Every build fails if one reaches any output file (test in `tests/build-gates.test.mjs`) | Owner's instruction. The build check stops them returning in future edits. En dashes were kept at first (not requested); see the next row |
 | 2026-12-18 | No en dashes either: all 75 changed to plain hyphens with the spacing kept ("9 am - 8 pm", "Mon-Sat", "Privacy Notice - Har’s Wellness"). The share image was regenerated because it had the hours drawn in with en dashes. The build check and its test now cover both dashes | Owner's instruction, following the em dash change |
+| 2026-12-18 | Committed in two commits (the old site moved to `legacy/`, then the rebuild) and pushed `redesign/premium-2026` to GitHub. `main` untouched | Owner's instruction. GitHub refused the first push because the commits carried the owner's private e-mail; at the owner's choice they were re-authored with the GitHub no-reply address before pushing |
 
 ## Running locally
 
@@ -128,9 +129,9 @@ npm test                                    # unit + API tests
 2. Dr. Thamaraiselvi P: clinical sign-off using `docs/CLINICAL_REVIEW.md`, recorded in `src/data/review.mjs`.
 3. Choose the delivery channel (Resend recommended) and set the Production secrets and bindings in Cloudflare.
 4. Testimonial consent (optional), the www → apex redirect rule, and the Elfsight/Tawk lead exports.
-5. Decide whether the 17 MB of baseline PNG evidence (and 6.5 MB of redesign WebP) should be committed or kept outside Git.
+5. The evidence images (17 MB of baseline PNG, 6.5 MB of redesign WebP) were committed with the branch on 18 Dec 2026. If the repository should stay small, decide whether to remove them in a later commit (they would stay in the history).
 
-**Claude (only on explicit request):** commit on `redesign/premium-2026`, push the branch, open a pull request. Never
+**Claude (only on explicit request):** open a pull request from `redesign/premium-2026` (committed and pushed on 18 Dec 2026). Never
 push `main` or deploy without the owner's go-ahead. After launch: the live checks in `DEPLOYMENT_CHECKLIST.md` §5, the
 Lighthouse re-run, and the 30/60-day reviews in `MEASUREMENT_PLAN.md`.
 
