@@ -13,8 +13,9 @@
  * The approval date (`on`, YYYY-MM-DD, not in the future) is shown as the reviewed/published date.
  */
 export const approvals = {
-  home: { status: 'pending' },
-  contact: { status: 'pending' },
+  home: { status: 'approved', by: 'Karthikeyan R M', on: '2026-12-18' },
+contact: { status: 'approved', by: 'Karthikeyan R M', on: '2026-12-18' },
+privacy: { status: 'approved', by: 'Karthikeyan R M', on: '2026-12-18' },
   about: { status: 'pending' },
   doctor: { status: 'pending' },
   services: { status: 'pending' },
@@ -31,7 +32,6 @@ export const approvals = {
   'article-lifting-vs-cupping': { status: 'pending' },
   'article-double-chin': { status: 'pending' },
   'article-after-30': { status: 'pending' },
-  privacy: { status: 'pending' },
   'not-found': { status: 'approved', by: 'n/a (utility page)', on: null },
   'enquiry-received': { status: 'approved', by: 'n/a (utility page)', on: null },
   'enquiry-problem': { status: 'approved', by: 'n/a (utility page)', on: null },
