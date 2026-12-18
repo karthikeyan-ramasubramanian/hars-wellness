@@ -1,0 +1,250 @@
+{
+  "ranAt": "2026-12-18T16:28:25.998Z",
+  "base": "http://127.0.0.1:8788",
+  "runtime": "wrangler pages dev (workerd) + local signed webhook sink",
+  "results": [
+    {
+      "scenario": "Empty submission shows an accessible error summary and sends nothing",
+      "pass": true,
+      "checks": [
+        {
+          "check": "error summary lists name, phone and consent",
+          "pass": true
+        },
+        {
+          "check": "focus moves to the error summary",
+          "pass": true
+        },
+        {
+          "check": "fields are marked aria-invalid",
+          "pass": true
+        },
+        {
+          "check": "inline message starts with a hidden \"Error:\" prefix",
+          "pass": true
+        },
+        {
+          "check": "no request sent to the server",
+          "pass": true
+        }
+      ],
+      "messages": [
+        "Enter your name.",
+        "Enter your mobile number.",
+        "Tick the box to let the clinic contact you about this request."
+      ]
+    },
+    {
+      "scenario": "Fixing a field clears its error message straight away",
+      "pass": true,
+      "checks": [
+        {
+          "check": "name error cleared after typing",
+          "pass": true
+        }
+      ]
+    },
+    {
+      "scenario": "Valid request: success only after confirmed delivery, exactly one message at the clinic",
+      "pass": true,
+      "checks": [
+        {
+          "check": "success heading \"Request received\" shown",
+          "pass": true
+        },
+        {
+          "check": "states the appointment is not yet confirmed",
+          "pass": true
+        },
+        {
+          "check": "focus moves to the success heading",
+          "pass": true
+        },
+        {
+          "check": "a reference is shown",
+          "pass": true
+        },
+        {
+          "check": "double tap sent only one request",
+          "pass": true
+        },
+        {
+          "check": "exactly one delivery at the sink for this reference",
+          "pass": true
+        },
+        {
+          "check": "delivery signature verified",
+          "pass": true
+        },
+        {
+          "check": "delivered details match the form",
+          "pass": true
+        },
+        {
+          "check": "enquiry_start and enquiry_accepted were counted",
+          "pass": true
+        }
+      ],
+      "ref": "HW-BV8NHB"
+    },
+    {
+      "scenario": "Provider failure: honest error with phone and WhatsApp, details kept, retry succeeds once",
+      "pass": true,
+      "checks": [
+        {
+          "check": "failure title is \"Your request was not sent.\"",
+          "pass": true
+        },
+        {
+          "check": "explains the problem",
+          "pass": true
+        },
+        {
+          "check": "entered details are kept",
+          "pass": true
+        },
+        {
+          "check": "focus moves to the error",
+          "pass": true
+        },
+        {
+          "check": "offers call and WhatsApp links",
+          "pass": true
+        },
+        {
+          "check": "retry shows success",
+          "pass": true
+        },
+        {
+          "check": "exactly one delivery after the retry",
+          "pass": true
+        },
+        {
+          "check": "two requests in total (failed + retry)",
+          "pass": true
+        }
+      ],
+      "ref": "HW-SESRDP"
+    },
+    {
+      "scenario": "Provider timeout: \"could not confirm\" (not \"not sent\"), and the retry cannot create a duplicate",
+      "pass": true,
+      "checks": [
+        {
+          "check": "visitor told the request could not be confirmed",
+          "pass": true
+        },
+        {
+          "check": "server gave up within about 8 seconds",
+          "pass": true
+        },
+        {
+          "check": "the first attempt did reach the sink (so \"not sent\" would have been false)",
+          "pass": true
+        },
+        {
+          "check": "retry used the same reference and was not delivered twice",
+          "pass": true
+        }
+      ],
+      "ref": "HW-P7DMD2",
+      "secondsWaited": 8
+    },
+    {
+      "scenario": "Offline: clear message, nothing lost, works once back online",
+      "pass": true,
+      "checks": [
+        {
+          "check": "offline message shown",
+          "pass": true
+        },
+        {
+          "check": "no request attempted while offline",
+          "pass": true
+        },
+        {
+          "check": "succeeds after reconnecting",
+          "pass": true
+        }
+      ]
+    },
+    {
+      "scenario": "Rate limit: a friendly explanation instead of silent failure",
+      "pass": true,
+      "checks": [
+        {
+          "check": "explains the limit and suggests waiting",
+          "pass": true
+        }
+      ]
+    },
+    {
+      "scenario": "Without JavaScript: the form still works and confirms honestly",
+      "pass": true,
+      "checks": [
+        {
+          "check": "lands on /enquiry-received",
+          "pass": true
+        },
+        {
+          "check": "heading is \"Request received\"",
+          "pass": true
+        },
+        {
+          "check": "exactly one delivery at the sink",
+          "pass": true
+        }
+      ]
+    },
+    {
+      "scenario": "Without JavaScript: an invalid number leads to an honest \"not sent\" page",
+      "pass": true,
+      "checks": [
+        {
+          "check": "lands on /enquiry-problem",
+          "pass": true
+        },
+        {
+          "check": "heading says the request was not sent",
+          "pass": true
+        }
+      ]
+    },
+    {
+      "scenario": "Service page Book link preselects the topic; clinic sees how the visitor found the site",
+      "pass": true,
+      "checks": [
+        {
+          "check": "topic preselected from ?topic=yoga",
+          "pass": true
+        },
+        {
+          "check": "delivered topic is \"Yoga\"",
+          "pass": true
+        },
+        {
+          "check": "delivered \"found via\" is a coarse category only",
+          "pass": true
+        }
+      ],
+      "ref": "HW-S6DD47"
+    },
+    {
+      "scenario": "Measurement never receives names, numbers or notes",
+      "pass": true,
+      "checks": [
+        {
+          "check": "event payloads contain no form contents",
+          "pass": true
+        },
+        {
+          "check": "event payloads only carry event, page group, referral and reason",
+          "pass": true
+        }
+      ],
+      "eventsObserved": 16,
+      "beaconsNotReadable": 1,
+      "offending": []
+    }
+  ]
+}

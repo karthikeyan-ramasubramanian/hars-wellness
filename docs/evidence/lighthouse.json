@@ -1,0 +1,418 @@
+{
+  "baseline-mobile": {
+    "base": "https://harswellness.in",
+    "formFactor": "mobile",
+    "runsPerPage": 3,
+    "measuredAt": "2026-12-18T10:37:32.346Z",
+    "lighthouseVersion": "13.9.0",
+    "conditions": "Lighthouse default mobile: simulated slow 4G (150ms RTT, 1.6Mbps), 4x CPU slowdown, Moto G Power viewport",
+    "results": [
+      {
+        "page": "/",
+        "median": {
+          "performance": 54,
+          "accessibility": 88,
+          "bestPractices": 73,
+          "seo": 100,
+          "fcpMs": 1724,
+          "lcpMs": 7410,
+          "tbtMs": 711,
+          "cls": 0,
+          "speedIndexMs": 4693,
+          "transferKB": 1764,
+          "requests": 49
+        },
+        "runs": [
+          {
+            "performance": 53,
+            "accessibility": 88,
+            "bestPractices": 73,
+            "seo": 100,
+            "fcp": 1825.5859999999998,
+            "lcp": 7936.763000000003,
+            "tbt": 788.5,
+            "cls": 0,
+            "si": 4322.123151858656,
+            "transferKB": 1928,
+            "requests": 55,
+            "lcpElement": null,
+            "failedAudits": [
+              "errors-in-console",
+              "third-party-cookies",
+              "color-contrast",
+              "heading-order",
+              "label-content-name-mismatch",
+              "link-name",
+              "inspector-issues"
+            ],
+            "runWarnings": []
+          },
+          {
+            "performance": 55,
+            "accessibility": 88,
+            "bestPractices": 73,
+            "seo": 100,
+            "fcp": 1666.4610000000002,
+            "lcp": 7409.662999999999,
+            "tbt": 683.9999999999991,
+            "cls": 0.00003354122826859878,
+            "si": 4693.16596436355,
+            "transferKB": 1764,
+            "requests": 49,
+            "lcpElement": null,
+            "failedAudits": [
+              "errors-in-console",
+              "third-party-cookies",
+              "color-contrast",
+              "heading-order",
+              "label-content-name-mismatch",
+              "link-name",
+              "inspector-issues"
+            ],
+            "runWarnings": []
+          },
+          {
+            "performance": 54,
+            "accessibility": 88,
+            "bestPractices": 73,
+            "seo": 100,
+            "fcp": 1723.8140399999997,
+            "lcp": 7244.4212800000005,
+            "tbt": 710.5,
+            "cls": 0.00003354122826859878,
+            "si": 5074.759442749597,
+            "transferKB": 1764,
+            "requests": 49,
+            "lcpElement": null,
+            "failedAudits": [
+              "errors-in-console",
+              "third-party-cookies",
+              "color-contrast",
+              "heading-order",
+              "label-content-name-mismatch",
+              "link-name",
+              "inspector-issues"
+            ],
+            "runWarnings": []
+          }
+        ]
+      },
+      {
+        "page": "/contact",
+        "median": {
+          "performance": 64,
+          "accessibility": 85,
+          "bestPractices": 73,
+          "seo": 100,
+          "fcpMs": 1813,
+          "lcpMs": 4555,
+          "tbtMs": 590,
+          "cls": 0,
+          "speedIndexMs": 5067,
+          "transferKB": 1599,
+          "requests": 43
+        },
+        "runs": [
+          {
+            "performance": 68,
+            "accessibility": 85,
+            "bestPractices": 73,
+            "seo": 100,
+            "fcp": 1813.3869999999997,
+            "lcp": 4039.9564999999993,
+            "tbt": 590,
+            "cls": 0.000003898809439768748,
+            "si": 4540.858229579904,
+            "transferKB": 1599,
+            "requests": 43,
+            "lcpElement": null,
+            "failedAudits": [
+              "errors-in-console",
+              "third-party-cookies",
+              "color-contrast",
+              "frame-title",
+              "heading-order",
+              "link-name",
+              "inspector-issues"
+            ],
+            "runWarnings": []
+          },
+          {
+            "performance": 64,
+            "accessibility": 85,
+            "bestPractices": 73,
+            "seo": 100,
+            "fcp": 2145.515,
+            "lcp": 4555.1425,
+            "tbt": 568,
+            "cls": 0,
+            "si": 5066.653348865352,
+            "transferKB": 1599,
+            "requests": 43,
+            "lcpElement": null,
+            "failedAudits": [
+              "errors-in-console",
+              "third-party-cookies",
+              "color-contrast",
+              "frame-title",
+              "heading-order",
+              "link-name",
+              "inspector-issues"
+            ],
+            "runWarnings": []
+          },
+          {
+            "performance": 60,
+            "accessibility": 85,
+            "bestPractices": 73,
+            "seo": 100,
+            "fcp": 1789.626,
+            "lcp": 4870.815,
+            "tbt": 699,
+            "cls": 0.000006127724395224778,
+            "si": 5299.4785556029,
+            "transferKB": 1599,
+            "requests": 43,
+            "lcpElement": null,
+            "failedAudits": [
+              "errors-in-console",
+              "third-party-cookies",
+              "color-contrast",
+              "frame-title",
+              "heading-order",
+              "link-name",
+              "inspector-issues"
+            ],
+            "runWarnings": []
+          }
+        ]
+      },
+      {
+        "page": "/naturopathy",
+        "median": {
+          "performance": 73,
+          "accessibility": 88,
+          "bestPractices": 73,
+          "seo": 100,
+          "fcpMs": 1689,
+          "lcpMs": 3996,
+          "tbtMs": 462,
+          "cls": 0,
+          "speedIndexMs": 4159,
+          "transferKB": 1267,
+          "requests": 28
+        },
+        "runs": [
+          {
+            "performance": 71,
+            "accessibility": 88,
+            "bestPractices": 73,
+            "seo": 100,
+            "fcp": 1709.7922000000003,
+            "lcp": 4222.655500000001,
+            "tbt": 460.5,
+            "cls": 0.000003898809439768748,
+            "si": 4593.191748763684,
+            "transferKB": 1267,
+            "requests": 28,
+            "lcpElement": null,
+            "failedAudits": [
+              "errors-in-console",
+              "third-party-cookies",
+              "color-contrast",
+              "heading-order",
+              "label-content-name-mismatch",
+              "link-name",
+              "inspector-issues"
+            ],
+            "runWarnings": []
+          },
+          {
+            "performance": 73,
+            "accessibility": 88,
+            "bestPractices": 73,
+            "seo": 100,
+            "fcp": 1673.6488800000002,
+            "lcp": 3996.0377799999997,
+            "tbt": 462,
+            "cls": 0.00003893031103167988,
+            "si": 4126.222418169639,
+            "transferKB": 1267,
+            "requests": 29,
+            "lcpElement": null,
+            "failedAudits": [
+              "errors-in-console",
+              "third-party-cookies",
+              "color-contrast",
+              "heading-order",
+              "label-content-name-mismatch",
+              "link-name",
+              "inspector-issues"
+            ],
+            "runWarnings": []
+          },
+          {
+            "performance": 73,
+            "accessibility": 88,
+            "bestPractices": 73,
+            "seo": 100,
+            "fcp": 1688.9320000000002,
+            "lcp": 3954.9892500000005,
+            "tbt": 461.5,
+            "cls": 0.000003898809439768748,
+            "si": 4158.659577722454,
+            "transferKB": 1267,
+            "requests": 28,
+            "lcpElement": null,
+            "failedAudits": [
+              "errors-in-console",
+              "third-party-cookies",
+              "color-contrast",
+              "heading-order",
+              "label-content-name-mismatch",
+              "link-name",
+              "inspector-issues"
+            ],
+            "runWarnings": []
+          }
+        ]
+      }
+    ]
+  },
+  "baseline-desktop": {
+    "base": "https://harswellness.in",
+    "formFactor": "desktop",
+    "runsPerPage": 1,
+    "measuredAt": "2026-12-18T10:38:18.864Z",
+    "lighthouseVersion": "13.9.0",
+    "conditions": "Desktop: 40ms RTT, 10Mbps, no CPU slowdown, 1350x940",
+    "results": [
+      {
+        "page": "/",
+        "median": {
+          "performance": 89,
+          "accessibility": 89,
+          "bestPractices": 73,
+          "seo": 100,
+          "fcpMs": 616,
+          "lcpMs": 1782,
+          "tbtMs": 92,
+          "cls": 0.002,
+          "speedIndexMs": 1747,
+          "transferKB": 1955,
+          "requests": 60
+        },
+        "runs": [
+          {
+            "performance": 89,
+            "accessibility": 89,
+            "bestPractices": 73,
+            "seo": 100,
+            "fcp": 616.475,
+            "lcp": 1781.754,
+            "tbt": 92,
+            "cls": 0.0021124685614413966,
+            "si": 1747.3052478446753,
+            "transferKB": 1955,
+            "requests": 60,
+            "lcpElement": null,
+            "failedAudits": [
+              "errors-in-console",
+              "third-party-cookies",
+              "color-contrast",
+              "heading-order",
+              "label-content-name-mismatch",
+              "link-name",
+              "inspector-issues"
+            ],
+            "runWarnings": []
+          }
+        ]
+      },
+      {
+        "page": "/contact",
+        "median": {
+          "performance": 81,
+          "accessibility": 85,
+          "bestPractices": 73,
+          "seo": 100,
+          "fcpMs": 690,
+          "lcpMs": 2857,
+          "tbtMs": 79,
+          "cls": 0.002,
+          "speedIndexMs": 1820,
+          "transferKB": 1829,
+          "requests": 92
+        },
+        "runs": [
+          {
+            "performance": 81,
+            "accessibility": 85,
+            "bestPractices": 73,
+            "seo": 100,
+            "fcp": 690.12,
+            "lcp": 2857.326,
+            "tbt": 79,
+            "cls": 0.002092018389038564,
+            "si": 1819.751539554328,
+            "transferKB": 1829,
+            "requests": 92,
+            "lcpElement": null,
+            "failedAudits": [
+              "errors-in-console",
+              "third-party-cookies",
+              "color-contrast",
+              "frame-title",
+              "heading-order",
+              "link-name",
+              "inspector-issues"
+            ],
+            "runWarnings": []
+          }
+        ]
+      },
+      {
+        "page": "/naturopathy",
+        "median": {
+          "performance": 95,
+          "accessibility": 88,
+          "bestPractices": 73,
+          "seo": 100,
+          "fcpMs": 684,
+          "lcpMs": 1196,
+          "tbtMs": 33,
+          "cls": 0.002,
+          "speedIndexMs": 1639,
+          "transferKB": 1275,
+          "requests": 29
+        },
+        "runs": [
+          {
+            "performance": 95,
+            "accessibility": 88,
+            "bestPractices": 73,
+            "seo": 100,
+            "fcp": 684.0930000000001,
+            "lcp": 1196.3210000000001,
+            "tbt": 33,
+            "cls": 0.0020881468240004798,
+            "si": 1639.1714050423507,
+            "transferKB": 1275,
+            "requests": 29,
+            "lcpElement": null,
+            "failedAudits": [
+              "errors-in-console",
+              "third-party-cookies",
+              "color-contrast",
+              "heading-order",
+              "label-content-name-mismatch",
+              "link-name",
+              "inspector-issues"
+            ],
+            "runWarnings": []
+          }
+        ]
+      }
+    ]
+  }
+}

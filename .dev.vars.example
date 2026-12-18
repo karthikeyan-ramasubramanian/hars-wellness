@@ -1,0 +1,22 @@
+# Copy to .dev.vars for local development (never commit real values).
+# In production, set these in Cloudflare Pages → Settings → Variables and secrets (encrypt the secrets).
+
+# --- Enquiry delivery: configure at least one channel. Without one, the form honestly reports that it cannot send.
+# E-mail via Resend (https://resend.com): verified sender and the clinic inbox(es), comma-separated.
+RESEND_API_KEY=
+ENQUIRY_FROM=
+ENQUIRY_TO=
+
+# Signed webhook: any HTTPS endpoint. The receiver should check X-HW-Signature (HMAC-SHA256 of "timestamp.body") and
+# X-HW-Timestamp. Note: Google Apps Script web apps cannot read request headers, so they cannot check the signature;
+# with Apps Script the secret URL is the only protection. Prefer e-mail via Resend, or a receiver that reads headers.
+ENQUIRY_WEBHOOK_URL=
+ENQUIRY_WEBHOOK_SECRET=
+
+# --- Optional
+# Secret used to scramble phone numbers / IP addresses into storage keys (any long random string).
+ENQUIRY_HASH_SECRET=
+# Extra allowed origins for the form, comma-separated (the site's own origin is always allowed).
+ALLOWED_ORIGINS=
+# Cloudflare Turnstile secret (runtime). The matching site key is TURNSTILE_SITE_KEY at build time.
+TURNSTILE_SECRET_KEY=

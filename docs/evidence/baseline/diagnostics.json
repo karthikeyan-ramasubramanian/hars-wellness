@@ -1,0 +1,767 @@
+{
+  "base": "https://harswellness.in",
+  "capturedAt": "2026-12-18T10:35:02.809Z",
+  "report": [
+    {
+      "url": "https://harswellness.in/about",
+      "width": 390,
+      "status": 200,
+      "file": "about-390.png",
+      "horizontalOverflow": false,
+      "docWidth": 390,
+      "viewport": 390,
+      "height": 6206,
+      "title": "About - Har's Wellness",
+      "h1": [
+        "Why us"
+      ],
+      "transferKB": 1158,
+      "requests": 29,
+      "thirdPartyHosts": [
+        "ad.doubleclick.net",
+        "analytics.google.com",
+        "fonts.googleapis.com",
+        "googleads.g.doubleclick.net",
+        "static.cloudflareinsights.com",
+        "stats.g.doubleclick.net",
+        "www.google.co.in",
+        "www.google.com",
+        "www.googletagmanager.com"
+      ],
+      "consoleErrors": [
+        "pageerror: GLightbox is not defined"
+      ],
+      "failed": []
+    },
+    {
+      "url": "https://harswellness.in/about",
+      "width": 1440,
+      "status": 200,
+      "file": "about-1440.png",
+      "horizontalOverflow": false,
+      "docWidth": 1440,
+      "viewport": 1440,
+      "height": 3774,
+      "title": "About - Har's Wellness",
+      "h1": [
+        "Why us"
+      ],
+      "transferKB": 19,
+      "requests": 25,
+      "thirdPartyHosts": [
+        "fonts.googleapis.com",
+        "fonts.gstatic.com",
+        "googleads.g.doubleclick.net",
+        "static.cloudflareinsights.com",
+        "www.google.co.in",
+        "www.google.com",
+        "www.googletagmanager.com"
+      ],
+      "consoleErrors": [
+        "pageerror: GLightbox is not defined"
+      ],
+      "failed": []
+    },
+    {
+      "url": "https://harswellness.in/naturopathy",
+      "width": 390,
+      "status": 200,
+      "file": "naturopathy-390.png",
+      "horizontalOverflow": false,
+      "docWidth": 390,
+      "viewport": 390,
+      "height": 3830,
+      "title": "Naturopathy - Har's Wellness",
+      "h1": [
+        "Naturopathy"
+      ],
+      "transferKB": 120,
+      "requests": 23,
+      "thirdPartyHosts": [
+        "fonts.googleapis.com",
+        "googleads.g.doubleclick.net",
+        "static.cloudflareinsights.com",
+        "www.google.co.in",
+        "www.google.com",
+        "www.googletagmanager.com"
+      ],
+      "consoleErrors": [
+        "pageerror: GLightbox is not defined"
+      ],
+      "failed": []
+    },
+    {
+      "url": "https://harswellness.in/naturopathy",
+      "width": 1440,
+      "status": 200,
+      "file": "naturopathy-1440.png",
+      "horizontalOverflow": false,
+      "docWidth": 1440,
+      "viewport": 1440,
+      "height": 1972,
+      "title": "Naturopathy - Har's Wellness",
+      "h1": [
+        "Naturopathy"
+      ],
+      "transferKB": 9,
+      "requests": 24,
+      "thirdPartyHosts": [
+        "fonts.googleapis.com",
+        "fonts.gstatic.com",
+        "googleads.g.doubleclick.net",
+        "static.cloudflareinsights.com",
+        "www.google.co.in",
+        "www.google.com",
+        "www.googletagmanager.com"
+      ],
+      "consoleErrors": [
+        "pageerror: GLightbox is not defined"
+      ],
+      "failed": []
+    },
+    {
+      "url": "https://harswellness.in/aesthetic",
+      "width": 390,
+      "status": 200,
+      "file": "aesthetic-390.png",
+      "horizontalOverflow": false,
+      "docWidth": 390,
+      "viewport": 390,
+      "height": 2533,
+      "title": "Aesthetic - Har's Wellness",
+      "h1": [
+        "Aesthetic"
+      ],
+      "transferKB": 9,
+      "requests": 24,
+      "thirdPartyHosts": [
+        "fonts.googleapis.com",
+        "googleads.g.doubleclick.net",
+        "static.cloudflareinsights.com",
+        "www.google.co.in",
+        "www.google.com",
+        "www.googletagmanager.com"
+      ],
+      "consoleErrors": [
+        "pageerror: GLightbox is not defined"
+      ],
+      "failed": []
+    },
+    {
+      "url": "https://harswellness.in/aesthetic",
+      "width": 1440,
+      "status": 200,
+      "file": "aesthetic-1440.png",
+      "horizontalOverflow": false,
+      "docWidth": 1440,
+      "viewport": 1440,
+      "height": 1569,
+      "title": "Aesthetic - Har's Wellness",
+      "h1": [
+        "Aesthetic"
+      ],
+      "transferKB": 9,
+      "requests": 24,
+      "thirdPartyHosts": [
+        "fonts.googleapis.com",
+        "fonts.gstatic.com",
+        "googleads.g.doubleclick.net",
+        "static.cloudflareinsights.com",
+        "www.google.co.in",
+        "www.google.com",
+        "www.googletagmanager.com"
+      ],
+      "consoleErrors": [
+        "pageerror: GLightbox is not defined"
+      ],
+      "failed": []
+    },
+    {
+      "url": "https://harswellness.in/testimonials",
+      "width": 390,
+      "status": 200,
+      "file": "testimonials-390.png",
+      "horizontalOverflow": false,
+      "docWidth": 390,
+      "viewport": 390,
+      "height": 3720,
+      "title": "Testimonials - Har's Wellness",
+      "h1": [
+        "Testimonials"
+      ],
+      "transferKB": 256,
+      "requests": 26,
+      "thirdPartyHosts": [
+        "fonts.googleapis.com",
+        "googleads.g.doubleclick.net",
+        "static.cloudflareinsights.com",
+        "www.google.co.in",
+        "www.google.com",
+        "www.googletagmanager.com"
+      ],
+      "consoleErrors": [
+        "pageerror: GLightbox is not defined"
+      ],
+      "failed": []
+    },
+    {
+      "url": "https://harswellness.in/testimonials",
+      "width": 1440,
+      "status": 200,
+      "file": "testimonials-1440.png",
+      "horizontalOverflow": false,
+      "docWidth": 1440,
+      "viewport": 1440,
+      "height": 2532,
+      "title": "Testimonials - Har's Wellness",
+      "h1": [
+        "Testimonials"
+      ],
+      "transferKB": 8,
+      "requests": 27,
+      "thirdPartyHosts": [
+        "fonts.googleapis.com",
+        "fonts.gstatic.com",
+        "googleads.g.doubleclick.net",
+        "static.cloudflareinsights.com",
+        "www.google.co.in",
+        "www.google.com",
+        "www.googletagmanager.com"
+      ],
+      "consoleErrors": [
+        "pageerror: GLightbox is not defined"
+      ],
+      "failed": []
+    },
+    {
+      "url": "https://harswellness.in/this-page-does-not-exist",
+      "width": 390,
+      "status": 200,
+      "file": "this-page-does-not-exist-390.png",
+      "horizontalOverflow": false,
+      "docWidth": 390,
+      "viewport": 390,
+      "height": 8676,
+      "title": "Best Naturopathy & Aesthetic Clinic in Chennai | Har's Wellness, Pallikaranai, Chennai.",
+      "h1": [
+        "Best Naturopathy & Skin Clinic in Chennai - Holistic Healing & Aesthetic Care"
+      ],
+      "transferKB": 603,
+      "requests": 31,
+      "thirdPartyHosts": [
+        "core.service.elfsight.com",
+        "elfsightcdn.com",
+        "embed.tawk.to",
+        "fonts.googleapis.com",
+        "googleads.g.doubleclick.net",
+        "static.cloudflareinsights.com",
+        "universe-static.elfsightcdn.com",
+        "www.google.co.in",
+        "www.google.com",
+        "www.googletagmanager.com"
+      ],
+      "consoleErrors": [
+        "pageerror: GLightbox is not defined",
+        "error: Access to script at 'https://embed.tawk.to/69c6bab36866611c34b0cea3/1jko4ijer' from origin 'https://harswellness.in' has been blocked by CORS policy: No 'Access-Control-Allow-Origin' header is present on the requested resource.",
+        "error: Failed to load resource: net::ERR_FAILED"
+      ],
+      "failed": [
+        "net::ERR_FAILED https://embed.tawk.to/69c6bab36866611c34b0cea3/1jko4ijer"
+      ]
+    },
+    {
+      "url": "https://harswellness.in/this-page-does-not-exist",
+      "width": 1440,
+      "status": 200,
+      "file": "this-page-does-not-exist-1440.png",
+      "horizontalOverflow": false,
+      "docWidth": 1440,
+      "viewport": 1440,
+      "height": 4234,
+      "title": "Best Naturopathy & Aesthetic Clinic in Chennai | Har's Wellness, Pallikaranai, Chennai.",
+      "h1": [
+        "Best Naturopathy & Skin Clinic in Chennai - Holistic Healing & Aesthetic Care"
+      ],
+      "transferKB": 177,
+      "requests": 38,
+      "thirdPartyHosts": [
+        "core.service.elfsight.com",
+        "elfsightcdn.com",
+        "embed.tawk.to",
+        "fonts.googleapis.com",
+        "fonts.gstatic.com",
+        "googleads.g.doubleclick.net",
+        "static.cloudflareinsights.com",
+        "universe-static.elfsightcdn.com",
+        "www.google.co.in",
+        "www.google.com",
+        "www.googletagmanager.com"
+      ],
+      "consoleErrors": [
+        "pageerror: GLightbox is not defined",
+        "error: Access to script at 'https://embed.tawk.to/69c6bab36866611c34b0cea3/1jko4ijer' from origin 'https://harswellness.in' has been blocked by CORS policy: No 'Access-Control-Allow-Origin' header is present on the requested resource.",
+        "error: Failed to load resource: net::ERR_FAILED"
+      ],
+      "failed": [
+        "net::ERR_FAILED https://embed.tawk.to/69c6bab36866611c34b0cea3/1jko4ijer"
+      ]
+    },
+    {
+      "url": "https://harswellness.in/",
+      "width": 360,
+      "status": 200,
+      "file": "home-360.png",
+      "horizontalOverflow": false,
+      "docWidth": 360,
+      "viewport": 360,
+      "height": 8970,
+      "title": "Best Naturopathy & Aesthetic Clinic in Chennai | Har's Wellness, Pallikaranai, Chennai.",
+      "h1": [
+        "Best Naturopathy & Skin Clinic in Chennai - Holistic Healing & Aesthetic Care"
+      ],
+      "transferKB": 1913,
+      "requests": 38,
+      "thirdPartyHosts": [
+        "ad.doubleclick.net",
+        "analytics.google.com",
+        "core.service.elfsight.com",
+        "elfsightcdn.com",
+        "embed.tawk.to",
+        "fonts.googleapis.com",
+        "googleads.g.doubleclick.net",
+        "static.cloudflareinsights.com",
+        "stats.g.doubleclick.net",
+        "universe-static.elfsightcdn.com",
+        "www.google.co.in",
+        "www.google.com",
+        "www.googletagmanager.com"
+      ],
+      "consoleErrors": [
+        "error: Access to script at 'https://embed.tawk.to/69c6bab36866611c34b0cea3/1jko4ijer' from origin 'https://harswellness.in' has been blocked by CORS policy: No 'Access-Control-Allow-Origin' header is present on the requested resource.",
+        "error: Failed to load resource: net::ERR_FAILED",
+        "pageerror: GLightbox is not defined"
+      ],
+      "failed": [
+        "net::ERR_FAILED https://embed.tawk.to/69c6bab36866611c34b0cea3/1jko4ijer"
+      ]
+    },
+    {
+      "url": "https://harswellness.in/",
+      "width": 390,
+      "status": 200,
+      "file": "home-390.png",
+      "horizontalOverflow": false,
+      "docWidth": 390,
+      "viewport": 390,
+      "height": 8676,
+      "title": "Best Naturopathy & Aesthetic Clinic in Chennai | Har's Wellness, Pallikaranai, Chennai.",
+      "h1": [
+        "Best Naturopathy & Skin Clinic in Chennai - Holistic Healing & Aesthetic Care"
+      ],
+      "transferKB": 47,
+      "requests": 34,
+      "thirdPartyHosts": [
+        "core.service.elfsight.com",
+        "elfsightcdn.com",
+        "embed.tawk.to",
+        "fonts.googleapis.com",
+        "googleads.g.doubleclick.net",
+        "static.cloudflareinsights.com",
+        "universe-static.elfsightcdn.com",
+        "www.google.co.in",
+        "www.google.com",
+        "www.googletagmanager.com"
+      ],
+      "consoleErrors": [
+        "pageerror: GLightbox is not defined",
+        "error: Access to script at 'https://embed.tawk.to/69c6bab36866611c34b0cea3/1jko4ijer' from origin 'https://harswellness.in' has been blocked by CORS policy: No 'Access-Control-Allow-Origin' header is present on the requested resource.",
+        "error: Failed to load resource: net::ERR_FAILED"
+      ],
+      "failed": [
+        "net::ERR_FAILED https://embed.tawk.to/69c6bab36866611c34b0cea3/1jko4ijer"
+      ]
+    },
+    {
+      "url": "https://harswellness.in/",
+      "width": 430,
+      "status": 200,
+      "file": "home-430.png",
+      "horizontalOverflow": false,
+      "docWidth": 430,
+      "viewport": 430,
+      "height": 8604,
+      "title": "Best Naturopathy & Aesthetic Clinic in Chennai | Har's Wellness, Pallikaranai, Chennai.",
+      "h1": [
+        "Best Naturopathy & Skin Clinic in Chennai - Holistic Healing & Aesthetic Care"
+      ],
+      "transferKB": 13,
+      "requests": 34,
+      "thirdPartyHosts": [
+        "core.service.elfsight.com",
+        "elfsightcdn.com",
+        "embed.tawk.to",
+        "fonts.googleapis.com",
+        "googleads.g.doubleclick.net",
+        "static.cloudflareinsights.com",
+        "universe-static.elfsightcdn.com",
+        "www.google.co.in",
+        "www.google.com",
+        "www.googletagmanager.com"
+      ],
+      "consoleErrors": [
+        "pageerror: GLightbox is not defined",
+        "error: Access to script at 'https://embed.tawk.to/69c6bab36866611c34b0cea3/1jko4ijer' from origin 'https://harswellness.in' has been blocked by CORS policy: No 'Access-Control-Allow-Origin' header is present on the requested resource.",
+        "error: Failed to load resource: net::ERR_FAILED"
+      ],
+      "failed": [
+        "net::ERR_FAILED https://embed.tawk.to/69c6bab36866611c34b0cea3/1jko4ijer"
+      ]
+    },
+    {
+      "url": "https://harswellness.in/",
+      "width": 768,
+      "status": 200,
+      "file": "home-768.png",
+      "horizontalOverflow": false,
+      "docWidth": 768,
+      "viewport": 768,
+      "height": 6728,
+      "title": "Best Naturopathy & Aesthetic Clinic in Chennai | Har's Wellness, Pallikaranai, Chennai.",
+      "h1": [
+        "Best Naturopathy & Skin Clinic in Chennai - Holistic Healing & Aesthetic Care"
+      ],
+      "transferKB": 13,
+      "requests": 31,
+      "thirdPartyHosts": [
+        "core.service.elfsight.com",
+        "elfsightcdn.com",
+        "embed.tawk.to",
+        "fonts.googleapis.com",
+        "googleads.g.doubleclick.net",
+        "static.cloudflareinsights.com",
+        "universe-static.elfsightcdn.com",
+        "www.google.co.in",
+        "www.google.com",
+        "www.googletagmanager.com"
+      ],
+      "consoleErrors": [
+        "pageerror: GLightbox is not defined",
+        "error: Access to script at 'https://embed.tawk.to/69c6bab36866611c34b0cea3/1jko4ijer' from origin 'https://harswellness.in' has been blocked by CORS policy: No 'Access-Control-Allow-Origin' header is present on the requested resource.",
+        "error: Failed to load resource: net::ERR_FAILED"
+      ],
+      "failed": [
+        "net::ERR_FAILED https://embed.tawk.to/69c6bab36866611c34b0cea3/1jko4ijer"
+      ]
+    },
+    {
+      "url": "https://harswellness.in/",
+      "width": 1024,
+      "status": 200,
+      "file": "home-1024.png",
+      "horizontalOverflow": false,
+      "docWidth": 1024,
+      "viewport": 1024,
+      "height": 4830,
+      "title": "Best Naturopathy & Aesthetic Clinic in Chennai | Har's Wellness, Pallikaranai, Chennai.",
+      "h1": [
+        "Best Naturopathy & Skin Clinic in Chennai - Holistic Healing & Aesthetic Care"
+      ],
+      "transferKB": 92,
+      "requests": 37,
+      "thirdPartyHosts": [
+        "core.service.elfsight.com",
+        "elfsightcdn.com",
+        "embed.tawk.to",
+        "fonts.googleapis.com",
+        "googleads.g.doubleclick.net",
+        "static.cloudflareinsights.com",
+        "universe-static.elfsightcdn.com",
+        "www.google.co.in",
+        "www.google.com",
+        "www.googletagmanager.com"
+      ],
+      "consoleErrors": [
+        "pageerror: GLightbox is not defined",
+        "error: Access to script at 'https://embed.tawk.to/69c6bab36866611c34b0cea3/1jko4ijer' from origin 'https://harswellness.in' has been blocked by CORS policy: No 'Access-Control-Allow-Origin' header is present on the requested resource.",
+        "error: Failed to load resource: net::ERR_FAILED"
+      ],
+      "failed": [
+        "net::ERR_FAILED https://embed.tawk.to/69c6bab36866611c34b0cea3/1jko4ijer"
+      ]
+    },
+    {
+      "url": "https://harswellness.in/",
+      "width": 1440,
+      "status": 200,
+      "file": "home-1440.png",
+      "horizontalOverflow": false,
+      "docWidth": 1440,
+      "viewport": 1440,
+      "height": 4234,
+      "title": "Best Naturopathy & Aesthetic Clinic in Chennai | Har's Wellness, Pallikaranai, Chennai.",
+      "h1": [
+        "Best Naturopathy & Skin Clinic in Chennai - Holistic Healing & Aesthetic Care"
+      ],
+      "transferKB": 21,
+      "requests": 38,
+      "thirdPartyHosts": [
+        "core.service.elfsight.com",
+        "elfsightcdn.com",
+        "embed.tawk.to",
+        "fonts.googleapis.com",
+        "fonts.gstatic.com",
+        "googleads.g.doubleclick.net",
+        "static.cloudflareinsights.com",
+        "universe-static.elfsightcdn.com",
+        "www.google.co.in",
+        "www.google.com",
+        "www.googletagmanager.com"
+      ],
+      "consoleErrors": [
+        "pageerror: GLightbox is not defined",
+        "error: Access to script at 'https://embed.tawk.to/69c6bab36866611c34b0cea3/1jko4ijer' from origin 'https://harswellness.in' has been blocked by CORS policy: No 'Access-Control-Allow-Origin' header is present on the requested resource.",
+        "error: Failed to load resource: net::ERR_FAILED"
+      ],
+      "failed": [
+        "net::ERR_FAILED https://embed.tawk.to/69c6bab36866611c34b0cea3/1jko4ijer"
+      ]
+    },
+    {
+      "url": "https://harswellness.in/",
+      "width": 1920,
+      "status": 200,
+      "file": "home-1920.png",
+      "horizontalOverflow": false,
+      "docWidth": 1920,
+      "viewport": 1920,
+      "height": 4234,
+      "title": "Best Naturopathy & Aesthetic Clinic in Chennai | Har's Wellness, Pallikaranai, Chennai.",
+      "h1": [
+        "Best Naturopathy & Skin Clinic in Chennai - Holistic Healing & Aesthetic Care"
+      ],
+      "transferKB": 13,
+      "requests": 38,
+      "thirdPartyHosts": [
+        "core.service.elfsight.com",
+        "elfsightcdn.com",
+        "embed.tawk.to",
+        "fonts.googleapis.com",
+        "fonts.gstatic.com",
+        "googleads.g.doubleclick.net",
+        "static.cloudflareinsights.com",
+        "universe-static.elfsightcdn.com",
+        "www.google.co.in",
+        "www.google.com",
+        "www.googletagmanager.com"
+      ],
+      "consoleErrors": [
+        "pageerror: GLightbox is not defined",
+        "error: Access to script at 'https://embed.tawk.to/69c6bab36866611c34b0cea3/1jko4ijer' from origin 'https://harswellness.in' has been blocked by CORS policy: No 'Access-Control-Allow-Origin' header is present on the requested resource.",
+        "error: Failed to load resource: net::ERR_FAILED"
+      ],
+      "failed": [
+        "net::ERR_FAILED https://embed.tawk.to/69c6bab36866611c34b0cea3/1jko4ijer"
+      ]
+    },
+    {
+      "url": "https://harswellness.in/contact",
+      "width": 360,
+      "status": 200,
+      "file": "contact-360.png",
+      "horizontalOverflow": false,
+      "docWidth": 360,
+      "viewport": 360,
+      "height": 2605,
+      "title": "Contact - Har's Wellness",
+      "h1": [
+        "Contact"
+      ],
+      "transferKB": 9,
+      "requests": 23,
+      "thirdPartyHosts": [
+        "fonts.googleapis.com",
+        "googleads.g.doubleclick.net",
+        "static.cloudflareinsights.com",
+        "www.google.co.in",
+        "www.google.com",
+        "www.googletagmanager.com"
+      ],
+      "consoleErrors": [
+        "pageerror: GLightbox is not defined"
+      ],
+      "failed": []
+    },
+    {
+      "url": "https://harswellness.in/contact",
+      "width": 390,
+      "status": 200,
+      "file": "contact-390.png",
+      "horizontalOverflow": false,
+      "docWidth": 390,
+      "viewport": 390,
+      "height": 2560,
+      "title": "Contact - Har's Wellness",
+      "h1": [
+        "Contact"
+      ],
+      "transferKB": 8,
+      "requests": 23,
+      "thirdPartyHosts": [
+        "fonts.googleapis.com",
+        "googleads.g.doubleclick.net",
+        "static.cloudflareinsights.com",
+        "www.google.co.in",
+        "www.google.com",
+        "www.googletagmanager.com"
+      ],
+      "consoleErrors": [
+        "pageerror: GLightbox is not defined"
+      ],
+      "failed": []
+    },
+    {
+      "url": "https://harswellness.in/contact",
+      "width": 430,
+      "status": 200,
+      "file": "contact-430.png",
+      "horizontalOverflow": false,
+      "docWidth": 430,
+      "viewport": 430,
+      "height": 2560,
+      "title": "Contact - Har's Wellness",
+      "h1": [
+        "Contact"
+      ],
+      "transferKB": 8,
+      "requests": 23,
+      "thirdPartyHosts": [
+        "fonts.googleapis.com",
+        "googleads.g.doubleclick.net",
+        "static.cloudflareinsights.com",
+        "www.google.co.in",
+        "www.google.com",
+        "www.googletagmanager.com"
+      ],
+      "consoleErrors": [
+        "pageerror: GLightbox is not defined"
+      ],
+      "failed": []
+    },
+    {
+      "url": "https://harswellness.in/contact",
+      "width": 768,
+      "status": 200,
+      "file": "contact-768.png",
+      "horizontalOverflow": false,
+      "docWidth": 768,
+      "viewport": 768,
+      "height": 2467,
+      "title": "Contact - Har's Wellness",
+      "h1": [
+        "Contact"
+      ],
+      "transferKB": 8,
+      "requests": 23,
+      "thirdPartyHosts": [
+        "fonts.googleapis.com",
+        "googleads.g.doubleclick.net",
+        "static.cloudflareinsights.com",
+        "www.google.co.in",
+        "www.google.com",
+        "www.googletagmanager.com"
+      ],
+      "consoleErrors": [
+        "pageerror: GLightbox is not defined"
+      ],
+      "failed": []
+    },
+    {
+      "url": "https://harswellness.in/contact",
+      "width": 1024,
+      "status": 200,
+      "file": "contact-1024.png",
+      "horizontalOverflow": false,
+      "docWidth": 1024,
+      "viewport": 1024,
+      "height": 1827,
+      "title": "Contact - Har's Wellness",
+      "h1": [
+        "Contact"
+      ],
+      "transferKB": 8,
+      "requests": 23,
+      "thirdPartyHosts": [
+        "fonts.googleapis.com",
+        "googleads.g.doubleclick.net",
+        "static.cloudflareinsights.com",
+        "www.google.co.in",
+        "www.google.com",
+        "www.googletagmanager.com"
+      ],
+      "consoleErrors": [
+        "pageerror: GLightbox is not defined"
+      ],
+      "failed": []
+    },
+    {
+      "url": "https://harswellness.in/contact",
+      "width": 1440,
+      "status": 200,
+      "file": "contact-1440.png",
+      "horizontalOverflow": false,
+      "docWidth": 1440,
+      "viewport": 1440,
+      "height": 1803,
+      "title": "Contact - Har's Wellness",
+      "h1": [
+        "Contact"
+      ],
+      "transferKB": 8,
+      "requests": 24,
+      "thirdPartyHosts": [
+        "fonts.googleapis.com",
+        "fonts.gstatic.com",
+        "googleads.g.doubleclick.net",
+        "static.cloudflareinsights.com",
+        "www.google.co.in",
+        "www.google.com",
+        "www.googletagmanager.com"
+      ],
+      "consoleErrors": [
+        "pageerror: GLightbox is not defined"
+      ],
+      "failed": [
+        "net::ERR_ABORTED https://www.google.com/maps/vt?pb=!1m5!1m4!1i16!2i47368!3i30393!4i256!2m1!1e1!3m12!2sen!3sIN!5e289!12m3!1e37!2m1!1ssmartmaps!12m4!1e26!2m2!1sstyles!2zcy5lOmx8cC"
+      ]
+    },
+    {
+      "url": "https://harswellness.in/contact",
+      "width": 1920,
+      "status": 200,
+      "file": "contact-1920.png",
+      "horizontalOverflow": false,
+      "docWidth": 1920,
+      "viewport": 1920,
+      "height": 1803,
+      "title": "Contact - Har's Wellness",
+      "h1": [
+        "Contact"
+      ],
+      "transferKB": 8,
+      "requests": 24,
+      "thirdPartyHosts": [
+        "fonts.googleapis.com",
+        "fonts.gstatic.com",
+        "googleads.g.doubleclick.net",
+        "static.cloudflareinsights.com",
+        "www.google.co.in",
+        "www.google.com",
+        "www.googletagmanager.com"
+      ],
+      "consoleErrors": [
+        "pageerror: GLightbox is not defined"
+      ],
+      "failed": []
+    }
+  ]
+}

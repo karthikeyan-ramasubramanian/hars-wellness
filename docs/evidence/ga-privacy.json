@@ -1,0 +1,146 @@
+{
+  "ranAt": "2026-12-18T16:29:01.883Z",
+  "base": "http://127.0.0.1:8790",
+  "note": "Analytics hits were answered locally (HTTP 204); none reached Google. Test identity was fake.",
+  "scriptsLoaded": [
+    "www.googletagmanager.com/gtag/js",
+    "www.googletagmanager.com/gtag/js"
+  ],
+  "cspViolations": [],
+  "events": [
+    {
+      "host": "www.google-analytics.com",
+      "path": "/g/collect",
+      "event": "page_view",
+      "page_location": "http://127.0.0.1:8790/service-b?utm_source=gbp&utm_medium=organic",
+      "page_title": "Service page B - Har’s Wellness",
+      "page_referrer": "https://www.google.com/",
+      "eventParams": [],
+      "ads": "1"
+    },
+    {
+      "host": "www.google-analytics.com",
+      "path": "/g/collect",
+      "event": "book_click",
+      "page_location": "http://127.0.0.1:8790/service-b?utm_source=gbp&utm_medium=organic",
+      "page_title": "Service page B - Har’s Wellness",
+      "page_referrer": "https://www.google.com/",
+      "eventParams": [
+        "ep.page_group=service",
+        "ep.referral_category=google_business_profile"
+      ],
+      "ads": "1"
+    },
+    {
+      "host": "www.google-analytics.com",
+      "path": "/g/collect",
+      "event": "page_view",
+      "page_location": "http://127.0.0.1:8790/contact",
+      "page_title": "Contact & Book an Appointment - Har’s Wellness, Pallikaranai",
+      "page_referrer": "http://127.0.0.1:8790/service-b",
+      "eventParams": [],
+      "ads": "1"
+    },
+    {
+      "host": "www.google-analytics.com",
+      "path": "/g/collect",
+      "event": "enquiry_start",
+      "page_location": "http://127.0.0.1:8790/contact",
+      "page_title": "Contact & Book an Appointment - Har’s Wellness, Pallikaranai",
+      "page_referrer": "http://127.0.0.1:8790/service-b",
+      "eventParams": [
+        "ep.page_group=contact",
+        "ep.referral_category=google_business_profile"
+      ],
+      "ads": "1"
+    },
+    {
+      "host": "www.google-analytics.com",
+      "path": "/g/collect",
+      "event": "form_start",
+      "page_location": "http://127.0.0.1:8790/contact",
+      "page_title": "Contact & Book an Appointment - Har’s Wellness, Pallikaranai",
+      "page_referrer": "http://127.0.0.1:8790/service-b",
+      "eventParams": [
+        "ep.form_id=enquiry-form",
+        "ep.form_destination=http://127.0.0.1:8790/api/enquiry",
+        "epn.form_length=15",
+        "ep.first_field_id=enq-name",
+        "ep.first_field_name=name",
+        "ep.first_field_type=text",
+        "epn.first_field_position=1"
+      ],
+      "ads": "1"
+    },
+    {
+      "host": "www.google-analytics.com",
+      "path": "/g/collect",
+      "event": "enquiry_accepted",
+      "page_location": "http://127.0.0.1:8790/contact",
+      "page_title": "Contact & Book an Appointment - Har’s Wellness, Pallikaranai",
+      "page_referrer": "http://127.0.0.1:8790/service-b",
+      "eventParams": [
+        "ep.page_group=contact",
+        "ep.referral_category=google_business_profile"
+      ],
+      "ads": "1"
+    },
+    {
+      "host": "www.google-analytics.com",
+      "path": "/g/collect",
+      "event": "user_engagement",
+      "page_location": "http://127.0.0.1:8790/contact",
+      "page_title": "Contact & Book an Appointment - Har’s Wellness, Pallikaranai",
+      "page_referrer": "http://127.0.0.1:8790/service-b",
+      "eventParams": [],
+      "ads": "1"
+    }
+  ],
+  "otherBlocked": [],
+  "checks": [
+    {
+      "label": "gtag.js loaded under the site CSP",
+      "pass": true
+    },
+    {
+      "label": "no Content-Security-Policy violations",
+      "pass": true
+    },
+    {
+      "label": "GA page views were sent (to the local stand-in)",
+      "pass": true
+    },
+    {
+      "label": "PCOS page reported as /service-b, title neutral",
+      "pass": true
+    },
+    {
+      "label": "external referrer reduced to origin only",
+      "pass": true
+    },
+    {
+      "label": "contact page location carries no topic or other query",
+      "pass": true
+    },
+    {
+      "label": "no name, number, message, health topic, utm_term or gclid anywhere in GA traffic",
+      "pass": true
+    },
+    {
+      "label": "GA site-search did not pick up ?q= / ?s= (no view_search_results, no search_term)",
+      "pass": true
+    },
+    {
+      "label": "our own enquiry events counted once, not merged with GA automatic form events",
+      "pass": true
+    },
+    {
+      "label": "no advertising hosts contacted (doubleclick, google.com ads)",
+      "pass": true
+    },
+    {
+      "label": "enquiry delivered (test sink) with analytics running",
+      "pass": true
+    }
+  ]
+}

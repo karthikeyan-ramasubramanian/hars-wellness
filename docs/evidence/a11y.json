@@ -1,0 +1,377 @@
+{
+  "ranAt": "2026-12-18T16:26:46.638Z",
+  "base": "http://127.0.0.1:8788",
+  "axeVersion": "4.14.1",
+  "axe": [
+    {
+      "page": "/",
+      "width": 390,
+      "violations": [],
+      "incomplete": 1,
+      "passes": 41
+    },
+    {
+      "page": "/contact",
+      "width": 390,
+      "violations": [],
+      "incomplete": 1,
+      "passes": 47
+    },
+    {
+      "page": "/about",
+      "width": 390,
+      "violations": [],
+      "incomplete": 1,
+      "passes": 44
+    },
+    {
+      "page": "/dr-thamaraiselvi",
+      "width": 390,
+      "violations": [],
+      "incomplete": 1,
+      "passes": 40
+    },
+    {
+      "page": "/services",
+      "width": 390,
+      "violations": [],
+      "incomplete": 1,
+      "passes": 47
+    },
+    {
+      "page": "/naturopathy",
+      "width": 390,
+      "violations": [],
+      "incomplete": 1,
+      "passes": 42
+    },
+    {
+      "page": "/aesthetic",
+      "width": 390,
+      "violations": [],
+      "incomplete": 1,
+      "passes": 46
+    },
+    {
+      "page": "/manual-facial-lifting",
+      "width": 390,
+      "violations": [],
+      "incomplete": 1,
+      "passes": 52
+    },
+    {
+      "page": "/pcos-lifestyle-support",
+      "width": 390,
+      "violations": [],
+      "incomplete": 1,
+      "passes": 46
+    },
+    {
+      "page": "/yoga",
+      "width": 390,
+      "violations": [],
+      "incomplete": 1,
+      "passes": 46
+    },
+    {
+      "page": "/testimonials",
+      "width": 390,
+      "violations": [],
+      "incomplete": 0,
+      "passes": 42
+    },
+    {
+      "page": "/faq",
+      "width": 390,
+      "violations": [],
+      "incomplete": 0,
+      "passes": 39
+    },
+    {
+      "page": "/knowledge-centre",
+      "width": 390,
+      "violations": [],
+      "incomplete": 0,
+      "passes": 38
+    },
+    {
+      "page": "/knowledge-centre/pcos-guide",
+      "width": 390,
+      "violations": [],
+      "incomplete": 0,
+      "passes": 40
+    },
+    {
+      "page": "/knowledge-centre/manual-facial-lifting-guide",
+      "width": 390,
+      "violations": [],
+      "incomplete": 0,
+      "passes": 50
+    },
+    {
+      "page": "/knowledge-centre/facial-lifting-vs-facial-cupping",
+      "width": 390,
+      "violations": [],
+      "incomplete": 0,
+      "passes": 45
+    },
+    {
+      "page": "/knowledge-centre/face-sculpting-double-chin",
+      "width": 390,
+      "violations": [],
+      "incomplete": 0,
+      "passes": 39
+    },
+    {
+      "page": "/knowledge-centre/facial-massage-after-30",
+      "width": 390,
+      "violations": [],
+      "incomplete": 0,
+      "passes": 39
+    },
+    {
+      "page": "/privacy",
+      "width": 390,
+      "violations": [],
+      "incomplete": 0,
+      "passes": 42
+    },
+    {
+      "page": "/enquiry-received",
+      "width": 390,
+      "violations": [],
+      "incomplete": 0,
+      "passes": 38
+    },
+    {
+      "page": "/enquiry-problem",
+      "width": 390,
+      "violations": [],
+      "incomplete": 0,
+      "passes": 38
+    },
+    {
+      "page": "/does-not-exist",
+      "width": 390,
+      "violations": [],
+      "incomplete": 0,
+      "passes": 38
+    },
+    {
+      "page": "/",
+      "width": 1440,
+      "violations": [],
+      "incomplete": 1,
+      "passes": 41
+    },
+    {
+      "page": "/contact",
+      "width": 1440,
+      "violations": [],
+      "incomplete": 1,
+      "passes": 47
+    },
+    {
+      "page": "/about",
+      "width": 1440,
+      "violations": [],
+      "incomplete": 1,
+      "passes": 44
+    },
+    {
+      "page": "/dr-thamaraiselvi",
+      "width": 1440,
+      "violations": [],
+      "incomplete": 1,
+      "passes": 40
+    },
+    {
+      "page": "/services",
+      "width": 1440,
+      "violations": [],
+      "incomplete": 1,
+      "passes": 46
+    },
+    {
+      "page": "/naturopathy",
+      "width": 1440,
+      "violations": [],
+      "incomplete": 1,
+      "passes": 42
+    },
+    {
+      "page": "/aesthetic",
+      "width": 1440,
+      "violations": [],
+      "incomplete": 1,
+      "passes": 46
+    },
+    {
+      "page": "/manual-facial-lifting",
+      "width": 1440,
+      "violations": [],
+      "incomplete": 1,
+      "passes": 51
+    },
+    {
+      "page": "/pcos-lifestyle-support",
+      "width": 1440,
+      "violations": [],
+      "incomplete": 1,
+      "passes": 46
+    },
+    {
+      "page": "/yoga",
+      "width": 1440,
+      "violations": [],
+      "incomplete": 1,
+      "passes": 46
+    },
+    {
+      "page": "/testimonials",
+      "width": 1440,
+      "violations": [],
+      "incomplete": 0,
+      "passes": 42
+    },
+    {
+      "page": "/faq",
+      "width": 1440,
+      "violations": [],
+      "incomplete": 0,
+      "passes": 39
+    },
+    {
+      "page": "/knowledge-centre",
+      "width": 1440,
+      "violations": [],
+      "incomplete": 0,
+      "passes": 38
+    },
+    {
+      "page": "/knowledge-centre/pcos-guide",
+      "width": 1440,
+      "violations": [],
+      "incomplete": 0,
+      "passes": 40
+    },
+    {
+      "page": "/knowledge-centre/manual-facial-lifting-guide",
+      "width": 1440,
+      "violations": [],
+      "incomplete": 0,
+      "passes": 49
+    },
+    {
+      "page": "/knowledge-centre/facial-lifting-vs-facial-cupping",
+      "width": 1440,
+      "violations": [],
+      "incomplete": 0,
+      "passes": 44
+    },
+    {
+      "page": "/knowledge-centre/face-sculpting-double-chin",
+      "width": 1440,
+      "violations": [],
+      "incomplete": 0,
+      "passes": 39
+    },
+    {
+      "page": "/knowledge-centre/facial-massage-after-30",
+      "width": 1440,
+      "violations": [],
+      "incomplete": 0,
+      "passes": 39
+    },
+    {
+      "page": "/privacy",
+      "width": 1440,
+      "violations": [],
+      "incomplete": 0,
+      "passes": 42
+    },
+    {
+      "page": "/enquiry-received",
+      "width": 1440,
+      "violations": [],
+      "incomplete": 0,
+      "passes": 38
+    },
+    {
+      "page": "/enquiry-problem",
+      "width": 1440,
+      "violations": [],
+      "incomplete": 0,
+      "passes": 38
+    },
+    {
+      "page": "/does-not-exist",
+      "width": 1440,
+      "violations": [],
+      "incomplete": 0,
+      "passes": 38
+    }
+  ],
+  "keyboard": [
+    {
+      "check": "first Tab reaches the skip link",
+      "pass": true,
+      "detail": "Skip to main content"
+    },
+    {
+      "check": "focused element has a visible outline",
+      "pass": true,
+      "detail": "solid 3px"
+    },
+    {
+      "check": "skip link moves focus to main content",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "menu button opens the mobile menu (aria-expanded=true)",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "focus stays with the menu (button or first link)",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "page content behind the open menu is inert",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "Escape closes the menu",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "focus returns to the menu button after Escape",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "desktop Services disclosure opens with Enter",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "Escape closes the Services disclosure",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "FAQ question opens with Enter",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "FAQ question closes with Space",
+      "pass": true,
+      "detail": ""
+    }
+  ]
+}
