@@ -88,7 +88,7 @@ export const faqs = [
   {
     id: 'pcos-managed-naturally',
     category: 'womens-wellness',
-    clinical: true,
+    clinical: { status: 'approved', by: 'Dr. Thamaraiselvi P', on: '2026-12-19' },
     q: 'Can PCOS be managed naturally?',
     short: 'Lifestyle changes (balanced nutrition, regular physical activity, good sleep and stress management) can improve the metabolic health of women with PCOS. Some women also need medical treatment.',
     more: () => html`<p>PCOS is a long-term condition, so the aim is to manage symptoms and lower future health risks rather than to “cure” it. Lifestyle support works best alongside regular check-ups with a doctor. If you have been prescribed medicine for PCOS, keep taking it and discuss any changes with the doctor who prescribed it.</p>`,
@@ -98,7 +98,7 @@ export const faqs = [
   {
     id: 'irregular-periods-pcos',
     category: 'womens-wellness',
-    clinical: true,
+    clinical: { status: 'approved', by: 'Dr. Thamaraiselvi P', on: '2026-12-19' },
     q: 'Does every woman with irregular periods have PCOS?',
     short: 'No. Irregular periods can have several causes, so a proper evaluation is important before PCOS is diagnosed.',
     more: () => html`<p>Thyroid problems, high prolactin, stress, significant weight change, breastfeeding and the years around menopause can all affect cycles. A doctor diagnoses PCOS using your history, examination and tests, and rules out other causes first.</p>`,
@@ -108,7 +108,7 @@ export const faqs = [
   {
     id: 'pcos-weight-loss',
     category: 'womens-wellness',
-    clinical: true,
+    clinical: { status: 'approved', by: 'Dr. Thamaraiselvi P', on: '2026-12-19' },
     q: 'Is weight loss necessary for every woman with PCOS?',
     short: 'No. PCOS affects women of all body sizes, and health goals should be individual.',
     more: () => html`<p>For some women, gradual weight change can help cycles and metabolic health; for others, the focus may be on fitness, nutrition quality, sleep, skin or emotional well-being. Supportive care should never involve shame or extreme diets.</p>`,
@@ -118,7 +118,7 @@ export const faqs = [
   {
     id: 'yoga-pcos',
     category: 'womens-wellness',
-    clinical: true,
+    clinical: { status: 'approved', by: 'Dr. Thamaraiselvi P', on: '2026-12-19' },
     q: 'Can yoga help women with PCOS?',
     short: 'Yoga can support physical activity, stress management and general well-being. It is not a stand-alone cure for PCOS.',
     more: () => html`<p>Many women find yoga an enjoyable way to stay active. It works best as one part of a wider plan that also includes nutrition, sleep and medical follow-up.</p>`,
@@ -128,7 +128,7 @@ export const faqs = [
   {
     id: 'pcos-pregnancy',
     category: 'womens-wellness',
-    clinical: true,
+    clinical: { status: 'approved', by: 'Dr. Thamaraiselvi P', on: '2026-12-19' },
     q: 'Can women with PCOS become pregnant?',
     short: 'Yes. Many women with PCOS become pregnant. Some need help with ovulation or fertility treatment.',
     more: () => html`<p>If you are planning a pregnancy, see a gynaecologist or fertility specialist for an individual assessment. Lifestyle support can sit alongside that care but does not replace it.</p>`,
@@ -138,7 +138,7 @@ export const faqs = [
   {
     id: 'fertility-support',
     category: 'womens-wellness',
-    clinical: true,
+    clinical: { status: 'approved', by: 'Dr. Thamaraiselvi P', on: '2026-12-19' },
     q: 'Does Har’s Wellness offer fertility support?',
     short: 'The clinic offers lifestyle support (nutrition guidance, yoga and stress management) that can sit alongside care from a gynaecologist or fertility specialist. It does not offer fertility treatment.',
     more: () => html`<p>If you have been trying to conceive for a year (or six months if you are 35 or older), or you have irregular or absent periods, please see a fertility specialist. Tell them about any wellness programme you are following.</p>`,
@@ -159,7 +159,7 @@ export const faqs = [
   {
     id: 'facial-lifting-work',
     category: 'facial-care',
-    clinical: true,
+    clinical: { status: 'approved', by: 'Dr. Thamaraiselvi P', on: '2026-12-19' },
     q: 'Does manual facial lifting really work?',
     short: 'Manual facial massage may make temporary puffiness less noticeable, and many people find it deeply relaxing; some feel their face looks fresher for a while afterwards. It does not give the results of surgical lifting, and it does not permanently lift sagging skin.',
     more: () => html`<p>Research on facial massage is limited and mostly small studies, so expectations should be modest. Many people enjoy it as a relaxing part of their skin-care routine; results vary with skin condition, age and consistency.</p>`,
@@ -169,7 +169,7 @@ export const faqs = [
   {
     id: 'facial-sessions',
     category: 'facial-care',
-    clinical: true,
+    clinical: { status: 'approved', by: 'Dr. Thamaraiselvi P', on: '2026-12-19' },
     q: 'How many manual facial lifting sessions will I need?',
     short: 'It depends on your skin and your goals. A consultation helps decide a suitable schedule. There is no fixed number that suits everyone.',
     more: () => html`<p>Because any visible effect is temporary, think of facial massage as something you repeat if you enjoy it, rather than a course that produces a permanent change.</p>`,
@@ -179,7 +179,7 @@ export const faqs = [
   {
     id: 'facial-painful',
     category: 'facial-care',
-    clinical: true,
+    clinical: { status: 'approved', by: 'Dr. Thamaraiselvi P', on: '2026-12-19' },
     q: 'Is manual face lifting painful?',
     short: 'It is usually gentle and relaxing. Excessive pressure should be avoided, so tell the therapist straight away if anything feels uncomfortable.',
     more: () => html`<p>Some techniques use firmer strokes along the jaw and cheeks, but they should never hurt. Skin may look slightly pink for a short while afterwards.</p>`,
@@ -189,7 +189,7 @@ export const faqs = [
   {
     id: 'facial-vs-botox',
     category: 'facial-care',
-    clinical: true,
+    clinical: { status: 'approved', by: 'Dr. Thamaraiselvi P', on: '2026-12-19' },
     q: 'Is manual facial lifting better than Botox?',
     short: 'They are different treatments and are not interchangeable. Manual facial massage is a non-invasive wellness technique; Botox is an injectable medical treatment.',
     more: () => html`<p>Facial massage does not paralyse muscles or fill volume, and it cannot copy the effect of injectables. If you are considering injectables, speak to a qualified dermatologist or plastic surgeon.</p>`,
@@ -208,7 +208,7 @@ export const faqs = [
   {
     id: 'best-face-sculpting',
     category: 'facial-care',
-    clinical: true,
+    clinical: { status: 'approved', by: 'Dr. Thamaraiselvi P', on: '2026-12-19' },
     q: 'What is the best non-invasive face sculpting treatment?',
     short: 'There is no single best treatment for everyone. The right choice depends on your skin, your goals, your budget and how much downtime you can accept.',
     more: () => html`<p>Hands-on options such as manual facial lifting and facial cupping are gentle and relaxing but give temporary, modest effects. Device-based and medical treatments work differently and carry different risks. A consultation can help you compare options honestly before you choose.</p>`,
@@ -218,7 +218,7 @@ export const faqs = [
   {
     id: 'massage-puffiness',
     category: 'facial-care',
-    clinical: true,
+    clinical: { status: 'approved', by: 'Dr. Thamaraiselvi P', on: '2026-12-19' },
     q: 'Does facial massage help reduce puffiness?',
     short: 'It may help temporary puffiness (for example, morning puffiness) look less noticeable for a while. The effect does not last.',
     more: () => html`<p>Ongoing or one-sided swelling, or swelling with pain, redness or itching, is different: see a doctor, because it can have medical causes such as allergy, infection or kidney or thyroid problems.</p>`,
@@ -228,7 +228,7 @@ export const faqs = [
   {
     id: 'cupping-vs-lifting',
     category: 'facial-care',
-    clinical: true,
+    clinical: { status: 'approved', by: 'Dr. Thamaraiselvi P', on: '2026-12-19' },
     q: 'What is the difference between facial cupping and manual lifting?',
     short: 'Facial cupping uses small suction cups glided over the skin; manual lifting uses the hands, with specific strokes and gentle pressure on facial muscles and tissues.',
     more: () => html`<p>Both are non-invasive and aim at relaxation and a refreshed look. Cupping can leave temporary redness, and should not be used over active acne or broken skin. Neither one is “better” for everyone.</p>`,
@@ -238,7 +238,7 @@ export const faqs = [
   {
     id: 'face-sculpting-safe',
     category: 'facial-care',
-    clinical: true,
+    clinical: { status: 'approved', by: 'Dr. Thamaraiselvi P', on: '2026-12-19' },
     q: 'Is natural face sculpting safe?',
     short: 'Gentle facial massage is low risk for most healthy adults when done with appropriate pressure and clean technique.',
     more: () => html`<p>Seek advice first if you have an active skin infection, inflamed acne, a recent facial procedure (such as fillers, threads, peels or surgery), a skin condition, unexplained facial swelling or a bleeding disorder, or if you take blood-thinning medicine. Stop and tell the therapist if anything hurts.</p>`,
@@ -288,7 +288,7 @@ export const faqs = [
   {
     id: 'what-is-naturopathy',
     category: 'general',
-    clinical: true,
+    clinical: { status: 'approved', by: 'Dr. Thamaraiselvi P', on: '2026-12-19' },
     q: 'What is naturopathy?',
     short: 'Naturopathy is a system of care that focuses on diet, lifestyle, yoga and natural therapies such as hydrotherapy, mud packs and massage to support health and well-being.',
     more: () => html`<p>In India, naturopathy doctors study for the BNYS degree (Bachelor of Naturopathy and Yogic Sciences). Naturopathy works best as a complement to conventional medical care, not as a replacement for diagnosis or prescribed treatment.</p>`,
@@ -298,7 +298,7 @@ export const faqs = [
   {
     id: 'consultation-what-happens',
     category: 'general',
-    clinical: true,
+    clinical: { status: 'approved', by: 'Dr. Thamaraiselvi P', on: '2026-12-19' },
     q: 'What happens in a naturopathy consultation?',
     short: 'The doctor asks about your health history, current medicines, diet, sleep, activity and stress, discusses your goals, and suggests a personalised plan.',
     more: () => html`<p>A plan may combine diet and lifestyle guidance, yoga and suitable therapies. The doctor should explain what each part involves, what it can realistically do and how progress will be reviewed. You can ask questions and decide what you want to go ahead with.</p>`,
@@ -317,7 +317,7 @@ export const faqs = [
   {
     id: 'painful-invasive',
     category: 'general',
-    clinical: true,
+    clinical: { status: 'approved', by: 'Dr. Thamaraiselvi P', on: '2026-12-19' },
     q: 'Are naturopathy therapies painful or invasive?',
     short: 'Most are non-invasive and comfortable. Acupuncture uses very fine needles, and cupping can leave round marks on the skin that fade over several days.',
     more: () => html`<p>Tell the clinic if you are pregnant, have a bleeding disorder, take blood thinners, have a pacemaker, or have skin conditions, as some therapies may not be suitable.</p>`,
@@ -327,7 +327,7 @@ export const faqs = [
   {
     id: 'stop-medicines',
     category: 'general',
-    clinical: true,
+    clinical: { status: 'approved', by: 'Dr. Thamaraiselvi P', on: '2026-12-19' },
     q: 'Should I stop my medicines when I start naturopathy?',
     short: 'No. Keep taking medicines prescribed by your doctor. Naturopathy and lifestyle care are meant to complement medical treatment.',
     more: () => html`<p>If your health improves, any change to prescribed medicine should be made only by the doctor who prescribed it, based on your check-ups and test results.</p>`,
@@ -337,7 +337,7 @@ export const faqs = [
   {
     id: 'which-concerns',
     category: 'general',
-    clinical: true,
+    clinical: { status: 'approved', by: 'Dr. Thamaraiselvi P', on: '2026-12-19' },
     q: 'Which health concerns can naturopathy support?',
     short: 'People often seek naturopathy and lifestyle support for weight management, PCOS-related concerns, stress and sleep, digestion, skin concerns and general fitness.',
     more: () => html`<p>For long-term conditions such as diabetes or high blood pressure, lifestyle support can help alongside the care of your own doctor, never instead of it. The consultation is the place to discuss whether the clinic’s services suit your situation.</p>`,
@@ -347,7 +347,7 @@ export const faqs = [
   {
     id: 'detox-meaning',
     category: 'general',
-    clinical: true,
+    clinical: { status: 'approved', by: 'Dr. Thamaraiselvi P', on: '2026-12-19' },
     q: 'What does “detox” mean at the clinic?',
     short: 'In naturopathy, a “detox” programme usually means a short, supervised period of simple eating, hydration, rest and therapies. It is not a treatment that removes specific toxins.',
     more: () => html`<p>Your liver and kidneys already clear waste from the body, and there is little scientific evidence that special detox diets remove “toxins”. Some people find a structured reset helps them start healthier habits. Ask the doctor exactly what the clinic’s programme would involve for you, and do not fast without supervision if you have diabetes, are pregnant or take regular medicines.</p>`,
@@ -357,7 +357,7 @@ export const faqs = [
   {
     id: 'pregnancy-safety',
     category: 'general',
-    clinical: true,
+    clinical: { status: 'approved', by: 'Dr. Thamaraiselvi P', on: '2026-12-19' },
     q: 'Can I have naturopathy treatments during pregnancy?',
     short: 'Tell the clinic if you are pregnant or trying to conceive. Some therapies are not suitable in pregnancy, and you should check with your obstetrician first.',
     more: () => html`<p>Gentle yoga and nutrition guidance may be possible with your obstetrician’s agreement. Avoid starting anything new without that advice.</p>`,
