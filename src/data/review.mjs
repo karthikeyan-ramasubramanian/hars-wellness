@@ -32,9 +32,9 @@ privacy: { status: 'approved', by: 'Karthikeyan R M', on: '2026-12-18' },
   'article-lifting-vs-cupping': { status: 'approved', by: 'Dr. Thamaraiselvi P', on: '2026-12-19' },
   'article-double-chin': { status: 'approved', by: 'Dr. Thamaraiselvi P', on: '2026-12-19' },
   'article-after-30': { status: 'approved', by: 'Dr. Thamaraiselvi P', on: '2026-12-19' },
-  'not-found': { status: 'approved', by: 'Venkat Dev Team', on: null },
-  'enquiry-received': { status: 'approved', by: 'Venkat Dev Team', on: null },
-  'enquiry-problem': { status: 'approved', by: 'Venkat Dev Team', on: null },
+  'not-found':        { status: 'approved', by: 'n/a (utility page)', on: null },
+'enquiry-received': { status: 'approved', by: 'n/a (utility page)', on: null },
+'enquiry-problem':  { status: 'approved', by: 'n/a (utility page)', on: null },
 };
 
 export const reviewOf = (id) => approvals[id] || { status: 'approved' };
